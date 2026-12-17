@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Enas Elshamy">
+  <rect width="64" height="64" rx="10" fill="#0E1A24"/>
+  <path d="M22 18h22v5.2H27.9v7.4h14.3v5.1H27.9v7.9H44V49H22z" fill="#FBF9F4"/>
+  <rect x="22" y="49" width="20" height="2.6" fill="#8FD3CE"/>
+</svg>
