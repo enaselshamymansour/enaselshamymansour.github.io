@@ -1,4 +1,4 @@
-# Enas Elshamy — enaselshamy.pages.dev
+# Enas Elshamy — enaselshamymansour.github.io
 # Search engines: everything is public and crawlable.
 
 User-agent: *
@@ -38,4 +38,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://enaselshamy.pages.dev/sitemap.xml
+Sitemap: https://enaselshamymansour.github.io/sitemap.xml

@@ -1,0 +1,109 @@
+# Enas Elshamy — Senior SEO Specialist
+
+> Enas Elshamy is a senior SEO specialist based in Cairo, Egypt, with eight years in technical and local SEO. She audits a site the way a customer uses it and the way a crawler reads it, then fixes what is broken in priority order. She works remotely with clients in the United States and Egypt, in English and Arabic. Most engagements start with a fixed-scope audit.
+
+## Profile
+
+- Name: Enas Elshamy (also written Enas Elshamy Mansour)
+- Job title: Senior SEO Specialist
+- Location: Cairo, Egypt (UTC+2), working remotely
+- Languages: English and Arabic
+- Experience: eight years in SEO
+- Email: enaselshamy.seo@gmail.com
+- LinkedIn: https://www.linkedin.com/in/enas-elshamy
+- CV (PDF): https://enaselshamymansour.github.io/Enas-Elshamy-CV-SEO-AI-Search.pdf
+- Website: https://enaselshamymansour.github.io/
+
+## Services
+
+Two kinds of work: a fixed-scope audit that says what is wrong and what to fix first, and hands-on implementation when the client wants someone to ship it. Most work starts with the audit.
+
+Areas of work: technical SEO audits; local SEO and Google Business Profile; schema and structured data; AI search readiness including llms.txt; content and on-page SEO shipped in WordPress; GA4 and Search Console reporting.
+
+### Technical and local SEO audit
+
+Fixed scope, one-off. A full read of the site against the way it is crawled, indexed and chosen. Delivered as one document in ten working days from the day access is granted, with the walkthrough call in the week after.
+
+Included: a crawl of the site plus a manual pass on the pages that earn the money; indexation, redirects, canonicals, sitemaps, internal links and page structure; Google Business Profile, categories, service areas and the review flow; schema checked against what each page actually says; the prioritised list, every item with its evidence.
+
+Not included: implementing the fixes (that is the retainer, or the client's developer); writing the pages the audit asks for; paid ads, link buying, or anything that needs a media budget.
+
+### Monthly SEO retainer
+
+Ongoing, month to month, with 30 days' notice. She keeps working the list: the technical fixes, the on-page changes and the local work, shipped and checked, with a short note each month. Plan on three to six months before the work settles into maintenance.
+
+Included: implementation in WordPress or the client's CMS, done by her rather than written up for someone else; a set number of pages and fixes each month, agreed in the written scope; local work on the profile, categories, service pages and review process; a monthly note in plain language on what changed, what it did and what is next; Search Console and GA4 kept clean enough to answer whether it worked.
+
+Not included: work beyond the agreed monthly scope (quoted before it starts); rebuilds, migrations or a new site; paid media and link acquisition.
+
+### Hourly SEO consult
+
+By the hour, booked in one-hour blocks. A second opinion, one stubborn problem, or a team that needs someone who has already seen it.
+
+Included: a call with the client's developer, agency or team about one specific question; a written summary of what she would do, sent the same week; Search Console, GA4 or a crawl walked through on a screen share; a plan or a proposal reviewed before the client commits to it.
+
+Not included: audit-level research across a whole site; implementation of the fixes; ongoing access to the client's accounts beyond the session.
+
+## Fees
+
+- Hourly consult: EGP 500 per hour, booked in one-hour blocks.
+- Technical and local SEO audit: EGP 2,000, one-off, fixed scope, ten working days.
+- Monthly retainer: EGP 3,000 per month, month to month with 30 days' notice.
+
+Fees are quoted in EGP or USD, whichever suits the client, and confirmed in the written scope before any work starts. The audit fee is fixed: it does not move because the list turns out to be longer. Anything outside the agreed scope is quoted separately before it starts.
+
+## How an engagement runs
+
+1. You write: send the URL, the market you sell in and what you think is not working. She replies with whether she is the right person for it and what she would look at first.
+2. The scope call: thirty minutes on the site together to agree what is in scope, what is out, and which of the three shapes fits.
+3. The written scope: one page with the scope, the fee in the client's currency, the dates and what she needs. Nothing starts until the client replies to approve it.
+4. Access and the work: read access to Search Console and GA4, editor access to the CMS, then crawl, test and read the site against the plan.
+5. Delivery and handover: the document with the prioritised list, the walkthrough call, then the client decides whether to stop, hand the list to their developer, or move to a retainer.
+
+## What the audit delivers
+
+One document with four parts: the document itself (a PDF written for the person who will act on it, in the order she would fix things, reasoning beside each finding); the prioritised list (every finding ordered by what it costs to leave it another month, with an effort note); the evidence (for each item the URL, what she saw, and the crawl output or screenshot that shows it); the walkthrough call (an hour with whoever needs to hear it, recorded if wanted).
+
+What it will not be: a three-thousand-row export with no order, a template with a logo on it, or a promise about positions the site has not earned yet.
+
+## Questions before you hire
+
+### How long before I see results?
+Technical fixes usually reach the index within a few weeks: pages that were not being found start getting found. Rankings on competitive terms move over three to six months, and a local business with a broken profile can move faster than that once the profile is fixed. Anyone who gives you a date and a position is guessing.
+
+### What access do you need?
+Read access to Search Console and GA4, editor access to the CMS, and manager access to the Business Profile if you have one. For redirects or server settings she asks for the specific thing she needs and hands it back when done. She does not need the hosting password.
+
+### Can you work on Wix or Shopify?
+Yes. Both allow the work that matters most: titles, headings, internal links, schema, collection and product structure, redirects, and the content itself. What she cannot do is change how the platform renders a page, and she says so rather than pretending otherwise.
+
+### Do you write the content?
+Some of it. She writes the pages that carry the commercial intent, the service and location pages, and the titles and descriptions. For longer editorial pieces she writes the brief, the outline and the internal links, and the client or a writer fills it in.
+
+### I already have an agency. Does that rule this out?
+No. A fair number of her audits are second opinions for businesses that already have someone. She does not take over the relationship or go behind the agency's back: the document is the client's to hand over, and she will get on a call with the agency if that is easier.
+
+### How do you report?
+A short written note once a month: what changed, what it did to the numbers that matter, what is next, and anything she got wrong. Search Console and GA4 are set up to answer one question, whether this worked.
+
+### Do you work with competitors of an existing client?
+No. One client per market and category, and if there is a conflict she says so before anything is sent. That is one reason the first reply is a conversation and not an invoice.
+
+### What do you need from the client?
+One person who can make decisions, the access above, and about two hours in the first fortnight to answer questions about the business: what a customer is worth, where the business will and will not travel, what has already been tried.
+
+### Do you guarantee rankings?
+No, and she would be careful with anyone who does. What she guarantees is the work: the audit gets done, the evidence is there, and the list is ordered by what it costs the client. What a search engine does with a site afterwards is not hers to promise.
+
+### Can I have the audit and stop there?
+Yes, and some businesses should. The audit stands on its own: document, list, evidence, walkthrough. Handing the list to the client's own developer is a good outcome, not a lost sale.
+
+## Contact
+
+Enas is looking for a remote senior SEO role and takes a small number of freelance audits alongside it. For a site that needs looking at, email the URL, the market (city or country, local or national), and what is not working to enaselshamy.seo@gmail.com. She looks at the site before answering, usually within two working days, and there is no charge for that first read.
+
+## Key links
+
+- Home: https://enaselshamymansour.github.io/
+- LinkedIn: https://www.linkedin.com/in/enas-elshamy
+- CV (PDF): https://enaselshamymansour.github.io/Enas-Elshamy-CV-SEO-AI-Search.pdf
