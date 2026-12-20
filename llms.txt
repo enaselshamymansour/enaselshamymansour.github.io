@@ -10,9 +10,11 @@
 - Languages: English and Arabic
 - Experience: eight years in SEO
 - Email: enaselshamy.seo@gmail.com
+- WhatsApp: +20 112 552 1755 (https://wa.me/201125521755)
 - LinkedIn: https://www.linkedin.com/in/enas-elshamy
 - CV (PDF): https://enaselshamymansour.github.io/Enas-Elshamy-CV-SEO-AI-Search.pdf
 - Website: https://enaselshamymansour.github.io/
+- Arabic edition: https://enaselshamymansour.github.io/ar/
 
 ## Services
 
@@ -100,10 +102,65 @@ Yes, and some businesses should. The audit stands on its own: document, list, ev
 
 ## Contact
 
-Enas is looking for a remote senior SEO role and takes a small number of freelance audits alongside it. For a site that needs looking at, email the URL, the market (city or country, local or national), and what is not working to enaselshamy.seo@gmail.com. She looks at the site before answering, usually within two working days, and there is no charge for that first read.
+Enas is looking for a remote senior SEO role and takes a small number of freelance audits alongside it. For a site that needs looking at, email the URL, the market (city or country, local or national), and what is not working to enaselshamy.seo@gmail.com, or send the same three things on WhatsApp (+20 112 552 1755, https://wa.me/201125521755). She looks at the site before answering, usually within two working days, and there is no charge for that first read.
+
+## Articles
+
+Two editions of the same pieces: Google updates, what changed, and what to do about it.
+
+- Google December 2026 core update: what changed and what to do — https://enaselshamymansour.github.io/blog/google-december-2026-core-update/ (19 December 2026). Google's core update for December 2026 finished on 18 December, 17 days after the rollout began on 2 December. The page carries the dated timeline (24 November announcement, 2 December start, the 8-9 December spam update, the 12-13 December volatility peak, the 16 December confirmation, the 18 December completion), the difference between a core update and a spam update, the three Search Console steps that show whether a site moved, four fixes in order, and the January 2027 update Google has announced.
+- All articles: https://enaselshamymansour.github.io/blog/
+- The same article in Arabic: https://enaselshamymansour.github.io/ar/blog/google-december-2026-core-update/
+
+## النسخة العربية
+
+النسخة العربية على https://enaselshamymansour.github.io/ar/ مكتوبة بالعربي المصري على خطة كلمات مفتاحية، مش ترجمة للإنجليزية: الصفحة الرئيسية على «مستشار سيو»، والخدمات على «خبير سيو»، والباقات على «أسعار خدمات تحسين محركات البحث في مصر»، وطريقة الشغل على «تهيئة الموقع لمحركات البحث»، والأسئلة على «إزاي تختار مستشار سيو»، والتواصل على «اطلب استشارة سيو». نفس الخدمات ونفس الأسعار ونفس الحقائق في النسختين، مع زر تبديل ووسوم hreflang.
+
+- الاسم: إيناس الشامي (ويُكتب أيضًا Enas Elshamy Mansour)
+- المسمى الوظيفي: مستشارة سيو (أخصائية SEO أولى)
+- الموقع: القاهرة، مصر (UTC+2)، تعمل عن بُعد
+- اللغات: العربية والإنجليزية
+- الخبرة: ثماني سنوات في SEO
+- البريد: enaselshamy.seo@gmail.com
+- لينكدإن: https://www.linkedin.com/in/enas-elshamy
+- النسخة العربية: https://enaselshamymansour.github.io/ar/
+
+نوعان من العمل: مراجعة بنطاق ثابت تقول ما الخطأ وما يجب إصلاحه أولًا، وتنفيذ فعلي عندما يريد العميل من يُنزّل العمل بنفسه. معظم العمل يبدأ بالمراجعة.
+
+مجالات العمل: مراجعات SEO تقنية؛ SEO محلي وملف النشاط على جوجل؛ البيانات المنظمة (Schema)؛ الجاهزية للبحث بالذكاء الاصطناعي بما فيها llms.txt؛ المحتوى وتحسين الصفحات منفَّذًا في ووردبريس؛ تقارير GA4 وSearch Console.
+
+### الأسعار
+
+- ساعة استشارة: 500 جنيه مصري في الساعة، تُحجز في جلسات من ساعة.
+- أوديت SEO تقني ومحلي: 2,000 جنيه مصري، مرة واحدة، بنطاق ثابت، عشرة أيام عمل.
+- ريتينر شهري: 3,000 جنيه مصري في الشهر، شهرًا بشهر مع إشعار قبل 30 يومًا.
+
+الأسعار بالجنيه المصري أو بالدولار، أيهما يناسب العميل، وتُثبَّت في النطاق المكتوب قبل بدء أي عمل. أجر المراجعة ثابت ولا يتغير لأن القائمة طلعت أطول.
+
+### كيف يسير التعاون
+
+1. ترسل أنت: رابط الموقع، والسوق التي تبيع فيها، وما تعتقد أنه لا يعمل. ترد إيناس بما إذا كانت الشخص المناسب وبما ستنظر إليه أولًا.
+2. مكالمة النطاق: ثلاثون دقيقة على الموقع معًا للاتفاق على ما داخل النطاق وما خارجه.
+3. النطاق المكتوب: صفحة واحدة فيها النطاق والأجر بعملة العميل والمواعيد وما تحتاجه. لا شيء يبدأ قبل الرد بالموافقة.
+4. الوصول والعمل: قراءة على Search Console وGA4، وتحرير على نظام إدارة المحتوى، ثم زحف واختبار وقراءة الموقع مقابل الخطة.
+5. التسليم: المستند مع القائمة المرتبة، ثم مكالمة الشرح، ثم يقرر العميل: التوقف، أو تسليم القائمة لمطوره، أو الانتقال إلى عقد شهري.
+
+### المقالات
+
+- تحديث جوجل ديسمبر ٢٠٢٦: إيه اللي حصل وإيه اللي تعمله — https://enaselshamymansour.github.io/ar/blog/google-december-2026-core-update/ (١٩ ديسمبر ٢٠٢٦). التحديث الأساسي لشهر ديسمبر ٢٠٢٦ خلص يوم ١٨ ديسمبر بعد ١٧ يوم من الـ rollout. الصفحة فيها التواريخ كاملة، والفرق بين الـ core update والـ spam update، وتلات خطوات في Search Console تبيّن إذا كان الموقع اتأثر، وأربع خطوات للتنفيذ بالترتيب، وتحديث يناير ٢٠٢٧ اللي جوجل أعلنته.
+- كل المقالات: https://enaselshamymansour.github.io/ar/blog/
+
+### التواصل
+
+إيناس تبحث عن وظيفة SEO أولى عن بُعد، وتقبل عددًا قليلًا من المراجعات المستقلة إلى جانبها. لمن لديه موقع يحتاج من ينظر إليه: يرسل الرابط، والسوق (المدينة أو البلد، محلي أو على مستوى البلد)، وما لا يعمل إلى enaselshamy.seo@gmail.com، أو يرسل نفس الثلاثة على واتساب (+20 112 552 1755، https://wa.me/201125521755). تنظر إلى الموقع قبل الرد، عادة خلال يومي عمل، ولا مقابل لهذه القراءة الأولى.
 
 ## Key links
 
 - Home: https://enaselshamymansour.github.io/
+- Articles: https://enaselshamymansour.github.io/blog/
+- Articles (Arabic): https://enaselshamymansour.github.io/ar/blog/
+- Google December 2026 core update (English): https://enaselshamymansour.github.io/blog/google-december-2026-core-update/
+- Google December 2026 core update (Arabic): https://enaselshamymansour.github.io/ar/blog/google-december-2026-core-update/
+- Arabic home: https://enaselshamymansour.github.io/ar/
 - LinkedIn: https://www.linkedin.com/in/enas-elshamy
 - CV (PDF): https://enaselshamymansour.github.io/Enas-Elshamy-CV-SEO-AI-Search.pdf

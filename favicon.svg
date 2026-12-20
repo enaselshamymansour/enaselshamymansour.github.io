@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Enas Elshamy">
-  <rect width="64" height="64" rx="10" fill="#0E1A24"/>
-  <path d="M22 18h22v5.2H27.9v7.4h14.3v5.1H27.9v7.9H44V49H22z" fill="#FBF9F4"/>
-  <rect x="22" y="49" width="20" height="2.6" fill="#8FD3CE"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#FBF5F5"/><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B160FF"/><stop offset="1" stop-color="#FF8F65"/></linearGradient></defs><g transform="translate(9 9) scale(0.72)"><rect x="0" y="34.6" width="14.1" height="29.4" rx="7.05" fill="url(#g)"/><rect x="25" y="17.9" width="14.1" height="46.1" rx="7.05" fill="url(#g)"/><rect x="49.9" y="0" width="14.1" height="64" rx="7.05" fill="url(#g)"/></g></svg>

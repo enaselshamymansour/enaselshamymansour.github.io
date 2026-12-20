@@ -859,3 +859,591 @@ h2{
   a{color:#000;text-decoration:none}
   a[href^="http"]::after{content:" (" attr(href) ")";font-size:.8em;color:#444}
 }
+
+
+/* ---------- brand update: video palette ---------- */
+:root{
+  --ink:#2B1B33;
+  --ink-2:#3B2A45;
+  --body:#3A2B42;
+  --muted:#6E5A78;
+  --paper:#FBF5F5;
+  --paper-2:#F7F1FA;
+  --card:#FFFFFF;
+  --rule:#EEE6F2;
+  --rule-2:#D8C9DE;
+  --accent:#B160FF;
+  --accent-hover:#9B47F0;
+  --accent-light:#E8DCEA;
+  --teal:#0B5F63;
+}
+html{background:#FBF5F5}
+body{
+  background:
+    radial-gradient(1200px 520px at 78% -10%, #EEE6F2 0%, rgba(238,230,242,0) 62%),
+    linear-gradient(180deg,#FBF5F5 0%,#FAF3F2 48%,#FBF5F5 100%);
+}
+.brand{display:inline-flex;align-items:center;gap:.55rem}
+.brand-mark{width:22px;height:22px;flex:none}
+.section-head h2::after{
+  content:"";display:block;width:64px;height:4px;border-radius:2px;
+  background:var(--teal);margin-top:.8rem;
+}
+.section-dark h2::after{background:#4FA9A2}
+.btn{
+  background:var(--accent);border-color:var(--accent);color:#fff;
+  border-radius:999px;padding:.85rem 1.45rem;
+  box-shadow:0 12px 26px -16px rgba(177,96,255,.9);
+}
+.btn:hover{background:var(--accent-hover);border-color:var(--accent-hover);color:#fff}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--rule-2);box-shadow:none}
+.btn-ghost:hover{background:#fff;color:var(--ink);border-color:var(--accent)}
+.tier{border-radius:20px;border-color:var(--rule);box-shadow:0 22px 44px -34px rgba(43,27,51,.45)}
+.tier-tag{color:var(--accent)}
+.portrait{border-radius:22px;box-shadow:0 26px 52px -36px rgba(43,27,51,.5)}
+.portrait img{border-radius:16px}
+.num{
+  background:linear-gradient(90deg,#B160FF,#FF8F65);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.svc li::before,.findings li::before{color:var(--accent)}
+.section-dark{background:linear-gradient(160deg,#2B1B33 0%,#3B2A45 100%);color:#F3E9F0}
+.section-dark a{color:#E8DCEA}
+.section-dark a:hover{color:#FFFFFF}
+
+@media (max-width:600px){
+  .header-inner{gap:.6rem;padding-block:.85rem}
+  .brand{font-size:.98rem}
+  .brand-mark{width:18px;height:18px}
+  .nav{gap:.55rem}
+  .nav a{font-size:.66rem;letter-spacing:.09em}
+}
+
+/* ==========================================================================
+   Arabic edition — ar/index.html
+   Self-hosted Arabic type (no Latin font forced onto Arabic text) and the
+   right-to-left rules that only apply to <html dir="rtl">. The English page
+   is untouched by everything below except .lang-switch.
+   ========================================================================== */
+
+@font-face{
+  font-family:"IBM Plex Sans Arabic";
+  src:url("fonts/plex-arabic-400.woff2") format("woff2");
+  font-weight:400;font-style:normal;font-display:swap;
+  unicode-range:U+0020-007E,U+00A0,U+00AB,U+00BB,U+0600-06FF,U+200C-200F,U+2010-2015,U+2018-201D,U+2026,U+2039-203A,U+2212;
+}
+@font-face{
+  font-family:"IBM Plex Sans Arabic";
+  src:url("fonts/plex-arabic-700.woff2") format("woff2");
+  font-weight:700;font-style:normal;font-display:swap;
+  unicode-range:U+0020-007E,U+00A0,U+00AB,U+00BB,U+0600-06FF,U+200C-200F,U+2010-2015,U+2018-201D,U+2026,U+2039-203A,U+2212;
+}
+@font-face{
+  font-family:"Noto Naskh Arabic";
+  src:url("fonts/naskh-arabic-var.woff2") format("woff2");
+  font-weight:400 700;font-style:normal;font-display:swap;
+  unicode-range:U+0020-007E,U+00A0,U+00AB,U+00BB,U+0600-06FF,U+200C-200F,U+2010-2015,U+2018-201D,U+2026,U+2039-203A,U+2212;
+}
+
+/* ---------- language switch (both editions) ---------- */
+
+.nav a.lang-switch{
+  display:inline-flex;align-items:center;
+  font-size:.72rem;
+  letter-spacing:.06em;
+  text-transform:none;
+  font-weight:600;
+  color:var(--ink);
+  border:1px solid var(--rule-2);
+  border-radius:2px;
+  padding:.36rem .55rem;
+  line-height:1.15;
+  white-space:nowrap;
+}
+.nav a.lang-switch:hover,
+.nav a.lang-switch:focus-visible{color:var(--accent);border-color:var(--accent);background:var(--paper-2)}
+
+@media (max-width:639px){
+  .nav a.lang-switch{font-size:.68rem;letter-spacing:.03em;padding:.33rem .45rem}
+}
+
+/* the extra header item needs a second line on narrow phones: the brand keeps
+   the first row and the section links move under it, nothing gets cut off */
+@media (max-width:479px){
+  .header-inner{flex-wrap:wrap;gap:.35rem 1rem}
+  .nav{gap:.7rem}
+}
+
+/* ---------- RTL ---------- */
+
+html[dir="rtl"]{
+  --serif:"Noto Naskh Arabic","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;
+  --measure:56ch;
+}
+
+/* Arabic is a joined script: any tracking breaks the joins, so neutralise it. */
+html[dir="rtl"] *{letter-spacing:normal}
+
+html[dir="rtl"] body{line-height:1.85}
+
+html[dir="rtl"] .brand{font-size:1.1rem;line-height:1.5}
+html[dir="rtl"] .hero-name{font-size:clamp(2.3rem,8vw,3.9rem);line-height:1.32}
+html[dir="rtl"] .hero-role{line-height:1.5;font-style:normal}
+html[dir="rtl"] .hero h1{line-height:1.45;max-width:30ch}
+html[dir="rtl"] .lead{line-height:1.85;max-width:58ch}
+html[dir="rtl"] h2{line-height:1.4;max-width:34ch}
+html[dir="rtl"] .svc h3,html[dir="rtl"] .steps h3{line-height:1.55}
+html[dir="rtl"] .svc p,html[dir="rtl"] .steps p{line-height:1.85}
+html[dir="rtl"] .tier-name{line-height:1.45}
+html[dir="rtl"] .tier-price{line-height:1.5;font-size:1.5rem}
+html[dir="rtl"] .tier-lede,html[dir="rtl"] .tier-block li,html[dir="rtl"] .tier-time{line-height:1.8}
+html[dir="rtl"] .deliver-item h3{line-height:1.5}
+html[dir="rtl"] .qa h3{line-height:1.65}
+html[dir="rtl"] .qa p{line-height:1.9}
+
+/* flipped offsets: what sits on the left in LTR sits on the right in RTL */
+html[dir="rtl"] .skip{left:auto;right:-9999px}
+html[dir="rtl"] .skip:focus{left:auto;right:1rem}
+
+html[dir="rtl"] .svc li,
+html[dir="rtl"] .findings li{padding:1.35rem 2.6rem 1.35rem 0}
+html[dir="rtl"] .svc li::before,
+html[dir="rtl"] .findings li::before{left:auto;right:0}
+
+html[dir="rtl"] .steps li{padding:1.3rem 2.6rem 1.3rem 0}
+html[dir="rtl"] .steps li::before{left:auto;right:0}
+
+html[dir="rtl"] .tier-block li{padding-left:0;padding-right:.95rem}
+html[dir="rtl"] .tier-block li::before{left:auto;right:0}
+
+html[dir="rtl"] .contact-send li{padding-left:0;padding-right:1.65rem;line-height:1.85}
+html[dir="rtl"] .contact-send li::before{left:auto;right:0}
+
+html[dir="rtl"] .about-grid h2{max-width:22ch}
+html[dir="rtl"] .faq-wrap h2{max-width:22ch}
+html[dir="rtl"] .section-dark h2{max-width:24ch}
+html[dir="rtl"] .contact-prose p{max-width:58ch;line-height:1.85}
+html[dir="rtl"] .contact-prose p:first-child{max-width:50ch;line-height:1.75}
+html[dir="rtl"] .contact-send li{max-width:52ch}
+html[dir="rtl"] .contact-prose .contact-send-after{max-width:52ch;line-height:1.85}
+
+@media (min-width:760px){
+  html[dir="rtl"] .svc li,
+  html[dir="rtl"] .findings li{padding-left:0;padding-right:4rem}
+  html[dir="rtl"] .steps li{padding-left:0;padding-right:4rem}
+}
+
+/* the CV link's icon leads the text in LTR; in RTL the arrow points the other way */
+html[dir="rtl"] .cv-link .icon{transform:scaleX(-1)}
+
+/* ---------- print: the brand palette stays on screen ---------- */
+/* The brand block paints .section-dark with a gradient and .num with clipped
+   gradient text. On paper that turns the contact section into a dark block with
+   black links, so reset both inside print only. */
+@media print{
+  .section-dark{background:#fff;color:#000}
+  .section-dark h2,.section-dark a,.section-dark a:hover{color:#000}
+  .section-dark h2::after{background:#000}
+  .contact-send li,.contact-send-title,.contact-prose p,.contact-prose .contact-send-after{color:#000}
+  .contact-send li::before{color:#000}
+  .num{background:none;color:#000}
+  .btn,.tier,.portrait{box-shadow:none}
+}
+
+/* ==========================================================================
+   Articles — /blog/ and /ar/blog/
+   One card list, one reading page, shared by both editions. Everything is
+   written with logical properties so the Arabic page flips without overrides.
+   ========================================================================== */
+
+/* ---------- breadcrumb ---------- */
+
+.crumbs{max-width:44rem;margin-inline:auto;padding-top:clamp(1.3rem,3.6vw,2rem)}
+.crumbs ol{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .55rem;list-style:none;margin:0;padding:0;font-size:.79rem;color:var(--muted)}
+.crumbs a{color:var(--muted);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:1px}
+.crumbs a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.crumbs li+li::before{content:"\203A";color:var(--rule-2);margin-inline-end:.55rem}
+.crumbs [aria-current]{color:var(--ink)}
+
+/* ---------- section head on the index ---------- */
+
+.blog-head{max-width:44rem;margin-inline:auto;padding-block:clamp(1.4rem,3.6vw,2.1rem) 0}
+.blog-head h1{
+  margin:0;
+  font-family:var(--serif);
+  font-weight:400;
+  font-size:clamp(1.9rem,5.4vw,2.8rem);
+  line-height:1.25;
+  letter-spacing:-0.012em;
+  color:var(--ink);
+}
+html[dir="rtl"] .blog-head h1{line-height:1.4}
+.blog-head .lead{margin-top:.85rem}
+
+/* ---------- post cards ---------- */
+
+.posts{list-style:none;max-width:44rem;margin:clamp(1.5rem,4vw,2.1rem) auto 0;padding:0;display:grid;gap:1rem}
+.post-card{
+  display:block;
+  padding:1.45rem 1.45rem 1.35rem;
+  background:var(--card);
+  border:1px solid var(--rule);
+  border-radius:20px;
+  box-shadow:0 22px 44px -34px rgba(43,27,51,.45);
+  text-decoration:none;
+  color:inherit;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.post-card:hover{border-color:var(--rule-2);transform:translateY(-1px)}
+.post-card-kicker{margin:0 0 .5rem;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+.post-card-title{
+  margin:0;
+  font-family:var(--serif);
+  font-weight:400;
+  font-size:clamp(1.18rem,3.1vw,1.48rem);
+  line-height:1.4;
+  letter-spacing:-0.005em;
+  color:var(--ink);
+  max-width:none;
+  text-wrap:balance;
+}
+html[dir="rtl"] .post-card-title{line-height:1.55}
+.post-card-excerpt{margin:.65rem 0 0;font-size:.96rem;line-height:1.75;color:var(--muted)}
+html[dir="rtl"] .post-card-excerpt{line-height:1.85}
+.post-card-meta{margin:.85rem 0 0;font-size:.8rem;color:var(--muted)}
+
+/* ---------- the reading page ---------- */
+
+.post{max-width:44rem;margin-inline:auto;padding-block:clamp(1.2rem,3.2vw,1.9rem) clamp(2.4rem,6vw,3.6rem)}
+.post-head{display:grid;gap:.65rem}
+.post-kicker{margin:0;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+.post-title{
+  margin:0;
+  font-family:var(--serif);
+  font-weight:400;
+  font-size:clamp(1.7rem,4.5vw,2.5rem);
+  line-height:1.28;
+  letter-spacing:-0.012em;
+  color:var(--ink);
+  max-width:32ch;
+  text-wrap:balance;
+}
+html[dir="rtl"] .post-title{line-height:1.45;max-width:30ch}
+.post-meta{display:flex;flex-wrap:wrap;gap:.3rem 1.15rem;margin:.15rem 0 0;font-size:.82rem;color:var(--muted)}
+
+.post-body{margin-top:clamp(1.3rem,3.4vw,1.9rem);font-size:1.01rem;line-height:1.8;color:var(--body)}
+.post-body > :first-child{margin-top:0}
+.post-body p{margin:0 0 1.1em;max-width:var(--measure)}
+.post-body .post-lead{font-size:1.1rem;line-height:1.72;color:var(--ink)}
+html[dir="rtl"] .post-body{line-height:1.95}
+html[dir="rtl"] .post-body .post-lead{line-height:1.9}
+
+.post-body h2{
+  margin:clamp(1.9rem,4.6vw,2.5rem) 0 .85rem;
+  font-family:var(--serif);
+  font-weight:400;
+  font-size:clamp(1.26rem,3.3vw,1.66rem);
+  line-height:1.3;
+  letter-spacing:-0.006em;
+  color:var(--ink);
+  max-width:none;
+  text-wrap:balance;
+}
+html[dir="rtl"] .post-body h2{line-height:1.5}
+.post-body h2::after{
+  content:"";display:block;width:42px;height:3px;border-radius:2px;
+  background:var(--teal);margin-top:.55rem;
+}
+.post-body ul,.post-body ol{margin:0 0 1.2em;padding-inline-start:1.3rem;max-width:var(--measure)}
+.post-body li{margin:0 0 .55em;line-height:1.72}
+.post-body li:last-child{margin-bottom:0}
+html[dir="rtl"] .post-body li{line-height:1.9}
+.post-body strong{color:var(--ink);font-weight:700}
+
+.post-callout{
+  margin:1.4rem 0 0;
+  padding:.95rem 1.15rem;
+  background:var(--card);
+  border:1px solid var(--rule);
+  border-inline-start:3px solid var(--accent);
+  border-radius:12px;
+  font-size:.97rem;
+  line-height:1.75;
+  color:var(--body);
+  max-width:var(--measure);
+}
+
+/* ---------- video ---------- */
+
+.post-video{margin:clamp(1.4rem,3.8vw,2rem) 0 0;max-width:44rem}
+.video-embed{
+  position:relative;
+  border:1px solid var(--rule);
+  border-radius:18px;
+  overflow:hidden;
+  background:#2B1B33;
+  box-shadow:0 24px 48px -36px rgba(43,27,51,.6);
+}
+.video-embed iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+.video-placeholder{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.55rem;
+  aspect-ratio:16/9;
+  padding:1.25rem;
+  text-align:center;
+  background:linear-gradient(160deg,#2B1B33 0%,#3B2A45 100%);
+  color:#F3E9F0;
+}
+.video-play{
+  width:clamp(42px,6.5vw,58px);height:clamp(42px,6.5vw,58px);
+  border-radius:50%;
+  display:grid;place-items:center;
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.32);
+}
+.video-play::before{
+  content:"";width:0;height:0;
+  border-style:solid;
+  border-width:.42em 0 .42em .7em;
+  border-color:transparent transparent transparent #F3E9F0;
+  font-size:clamp(13px,2.2vw,17px);
+  transform:translateX(2px);
+}
+.video-placeholder-title{margin:0;font-family:var(--serif);font-size:clamp(.98rem,2.5vw,1.12rem);line-height:1.5;color:#F3E9F0}
+.video-placeholder-note{margin:0;font-size:.84rem;line-height:1.5;color:#C9BBD2}
+/* the reading column sets paragraph margins; the pieces inside the video poster keep their own */
+.post-body .video-placeholder p{margin:0;max-width:none}
+.post-body .post-related-title{margin:0}
+.post-body .post-toc > p{margin:0 0 .55rem}
+.post-body .post-sources h2{margin-top:0}
+
+/* ---------- table of contents ---------- */
+
+.post-toc{
+  margin:clamp(1.5rem,3.8vw,1.9rem) 0 0;
+  padding:1.05rem 1.2rem 1.1rem;
+  background:var(--card);
+  border:1px solid var(--rule);
+  border-radius:16px;
+  max-width:var(--measure);
+}
+.post-toc p{margin:0 0 .55rem;font-size:.69rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+.post-toc ol{
+  list-style:none;counter-reset:toc;
+  margin:0;padding:0;
+  font-size:.94rem;line-height:1.6;max-width:none;
+}
+.post-toc li{
+  counter-increment:toc;position:relative;
+  margin:0 0 .3rem;padding-inline-start:1.55rem;line-height:1.6;
+}
+.post-toc li:last-child{margin-bottom:0}
+.post-toc li::before{
+  content:counter(toc) ".";
+  position:absolute;inset-inline-start:0;top:0;
+  font-variant-numeric:tabular-nums;color:var(--muted);
+}
+.post-toc a{color:var(--body);text-decoration:none;border-bottom:1px solid transparent}
+.post-toc a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+
+/* ---------- sources ---------- */
+
+.post-sources{margin-top:clamp(1.9rem,4.6vw,2.5rem);padding-top:1.05rem;border-top:1px solid var(--rule);max-width:var(--measure)}
+.post-sources h2{margin-top:0}
+.post-sources ul{list-style:none;margin:0;padding:0;display:grid;gap:.8rem;max-width:none}
+.post-sources li{font-size:.92rem;line-height:1.65;margin:0}
+.post-sources a{overflow-wrap:anywhere}
+
+/* ---------- closing blocks ---------- */
+
+.post-cta{
+  margin:clamp(1.9rem,4.6vw,2.5rem) 0 0;
+  padding:1.25rem 1.35rem;
+  border:1px solid var(--rule-2);
+  border-radius:18px;
+  max-width:var(--measure);
+  display:grid;gap:.85rem;
+}
+.post-cta p{margin:0;color:var(--ink);font-weight:600;line-height:1.65;max-width:none}
+.post-cta p:last-child{font-weight:400}
+
+.post-author{
+  margin:1.5rem 0 0;
+  padding:1.15rem 1.3rem;
+  background:var(--paper-2);
+  border:1px solid var(--rule);
+  border-radius:16px;
+  max-width:var(--measure);
+}
+.post-author-name{margin:0 0 .35rem;font-family:var(--serif);font-size:1.06rem;color:var(--ink)}
+.post-author p{margin:0;font-size:.94rem;line-height:1.7;color:var(--muted);max-width:none}
+html[dir="rtl"] .post-author p{line-height:1.85}
+
+.post-related{margin:1.5rem 0 0;max-width:var(--measure)}
+.post-related-title{margin:0;font-size:.69rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+.post-related ul{list-style:none;margin:.5rem 0 0;padding:0;display:grid;gap:.4rem;font-size:.94rem;line-height:1.6}
+.post-related li{margin:0;line-height:1.6}
+
+/* ---------- one extra line inside a service item ---------- */
+
+.svc .svc-more{margin-top:.55rem;font-size:.92rem}
+.svc .svc-more a{font-weight:600}
+
+/* ---------- print ---------- */
+
+@media print{
+  .post-video,.post-toc,.post-cta,.crumbs{display:none}
+  .post{max-width:none}
+  .post-body a{color:#000}
+}
+
+/* ==========================================================================
+   WhatsApp CTA — added 20 December 2026
+   The brand palette, the fonts and the logo are untouched. The only new colour
+   is WhatsApp's own green, and it lives on the WhatsApp button only.
+   ========================================================================== */
+
+.btn-wa{
+  display:inline-flex;align-items:center;gap:.55rem;
+  background:#25D366;
+  border-color:#1EA855;
+  color:#06281A;
+  font-weight:700;
+  box-shadow:0 1px 0 rgba(6,40,26,.18);
+}
+.btn-wa:hover,.btn-wa:focus-visible{background:#1FBF5A;border-color:#17944A;color:#06281A;text-decoration:none}
+.btn-wa:active{transform:translateY(1px)}
+.section-dark .btn-wa{background:#25D366;border-color:#1EA855;color:#06281A}
+.section-dark .btn-wa:hover,.section-dark .btn-wa:focus-visible{background:#1FBF5A;border-color:#17944A;color:#06281A}
+
+.wa-ico{width:1.15em;height:1.15em;flex:0 0 auto;fill:currentColor}
+
+.nav-cta{display:none}
+@media (min-width:900px){
+  .nav-cta{
+    display:inline-flex;align-items:center;
+    background:#25D366;color:#06281A;
+    border:1px solid #1EA855;border-radius:2px;
+    padding:.4rem .8rem;
+    font-weight:700;
+    letter-spacing:.08em;
+  }
+  .nav-cta:hover,.nav-cta:focus-visible{background:#1FBF5A;border-color:#17944A;color:#06281A;border-bottom-color:#17944A}
+}
+/* the header carries two more items now: tighten it on the narrow desktops */
+@media (min-width:900px) and (max-width:1099px){
+  .nav{gap:1rem}
+  .nav a{font-size:.7rem;letter-spacing:.11em}
+}
+
+.cta-note{margin:.7rem 0 0;font-size:.86rem;line-height:1.5;color:var(--muted);max-width:48ch}
+.section-dark .cta-note{color:#C9D2D8}
+html[dir="rtl"] .cta-note{max-width:52ch;line-height:1.85}
+
+.cta-inline{margin:1.7rem 0 0}
+
+/* the phone number never breaks across two lines in RTL */
+.tel{white-space:nowrap;unicode-bidi:isolate}
+
+.steps .when{
+  display:inline-block;
+  margin-inline-start:.5rem;
+  padding:.1rem .45rem;
+  font-family:var(--sans);
+  font-size:.66rem;
+  font-weight:600;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--accent);
+  background:var(--paper-2);
+  border:1px solid var(--rule);
+  border-radius:2px;
+  vertical-align:.14em;
+  white-space:nowrap;
+}
+html[dir="rtl"] .steps .when{letter-spacing:normal;font-size:.72rem;padding:.05rem .5rem}
+
+.cta-block{
+  max-width:var(--measure);
+  margin:2.1rem 0 0;
+  padding:1.4rem 1.4rem 1.3rem;
+  background:var(--paper-2);
+  border:1px solid var(--rule);
+  border-inline-start:3px solid #25D366;
+}
+.cta-block-lead{margin:0 0 1.05rem;color:var(--ink);font-size:1rem;line-height:1.6}
+.cta-block-actions{margin:0}
+html[dir="rtl"] .cta-block-lead{line-height:1.85}
+
+.contact-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem}
+.section-dark .btn-ghost{background:transparent;color:var(--paper);border-color:rgba(251,249,244,.45)}
+.section-dark .btn-ghost:hover,.section-dark .btn-ghost:focus-visible{background:transparent;color:var(--paper);border-color:var(--paper)}
+
+/* ---------- floating WhatsApp button ---------- */
+
+.wa-dock{
+  position:fixed;
+  right:1rem;
+  bottom:1rem;
+  bottom:calc(1rem + env(safe-area-inset-bottom,0px));
+  z-index:40;
+  display:none;
+  padding:.55rem 1.5rem .55rem .8rem;
+  background:#25D366;
+  border-radius:999px;
+  box-shadow:0 6px 20px rgba(14,26,36,.22);
+}
+body.wa-dock-on .wa-dock{display:block}
+.wa-dock-link{
+  display:inline-flex;align-items:center;gap:.6rem;
+  color:#06281A;text-decoration:none;font-weight:700;font-size:.94rem;
+}
+.wa-dock-link:hover,.wa-dock-link:focus-visible{color:#06281A;text-decoration:none}
+.wa-dock .wa-ico{width:22px;height:22px}
+.wa-dock-label{display:flex;flex-direction:column;line-height:1.2;text-align:left}
+.wa-dock-label small{font-weight:500;font-size:.72rem;opacity:.82;letter-spacing:.01em}
+.wa-dock-close{
+  position:absolute;top:-.7rem;right:-.7rem;
+  box-shadow:0 1px 4px rgba(14,26,36,.18);
+  width:1.5rem;height:1.5rem;
+  display:grid;place-items:center;
+  padding:0;
+  border:1px solid var(--rule-2);
+  border-radius:50%;
+  background:var(--paper);
+  color:var(--ink);
+  font-size:.95rem;line-height:1;
+  cursor:pointer;
+}
+.wa-dock-close:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+@media (max-width:639px){
+  .wa-dock{left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom,0px));border-radius:8px;padding:.6rem .9rem}
+  .wa-dock-link{width:100%;justify-content:center}
+  .wa-dock-close{top:-.65rem;right:0}
+  body.wa-dock-on{padding-bottom:4.6rem}
+}
+
+/* RTL: the floating button and its close handle move to the left edge */
+html[dir="rtl"] .wa-dock{right:auto;left:1rem}
+html[dir="rtl"] .wa-dock-close{right:auto;left:-.7rem}
+html[dir="rtl"] .wa-dock-label{text-align:right}
+@media (max-width:639px){
+  html[dir="rtl"] .wa-dock{left:.75rem;right:.75rem}
+  html[dir="rtl"] .wa-dock-close{left:0;right:auto}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .btn-wa:active{transform:none}
+}
+
+@media print{
+  .wa-dock,.nav-cta,.btn-wa,.cta-note,.cta-block{display:none}
+}
+
+/* the header carries one more link now: on phones the section links wrap
+   instead of running off the edge of the screen */
+@media (max-width:639px){
+  .nav{flex-wrap:wrap;justify-content:flex-start;gap:.3rem .85rem}
+  .nav a{padding-block:.35rem}
+}
