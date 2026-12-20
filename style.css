@@ -102,6 +102,14 @@ a:hover{color:var(--accent-hover);text-decoration-thickness:2px}
   border-bottom:1px solid transparent;
 }
 .nav a:hover,.nav a:focus-visible{color:var(--ink);border-bottom-color:var(--accent)}
+.nav-current{
+  font-size:.74rem;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--ink);
+  padding-block:.45rem;
+  border-bottom:1px solid var(--accent);
+}
 
 .nav-wide{display:none}
 
@@ -832,14 +840,14 @@ h2{
 
 @media (max-width:639px){
   .nav{gap:.65rem}
-  .nav a{font-size:.7rem;letter-spacing:.11em;padding-block:.6rem}
+  .nav a,.nav-current{font-size:.7rem;letter-spacing:.11em;padding-block:.6rem}
   .header-inner{gap:.75rem;padding-block:.9rem}
   .brand{font-size:1rem}
 }
 
 @media (max-width:359px){
   .brand{font-size:.92rem}
-  .nav a{font-size:.66rem;letter-spacing:.08em}
+  .nav a,.nav-current{font-size:.66rem;letter-spacing:.08em}
   .header-inner{flex-wrap:wrap;gap:.2rem 1rem}
   .nav{width:100%;justify-content:space-between;gap:.5rem}
   .section{scroll-margin-top:6rem}
@@ -916,7 +924,7 @@ body{
   .brand{font-size:.98rem}
   .brand-mark{width:18px;height:18px}
   .nav{gap:.55rem}
-  .nav a{font-size:.66rem;letter-spacing:.09em}
+  .nav a,.nav-current{font-size:.66rem;letter-spacing:.09em}
 }
 
 /* ==========================================================================
@@ -1084,6 +1092,7 @@ html[dir="rtl"] .blog-head h1{line-height:1.4}
 /* ---------- post cards ---------- */
 
 .posts{list-style:none;max-width:44rem;margin:clamp(1.5rem,4vw,2.1rem) auto 0;padding:0;display:grid;gap:1rem}
+.posts-note{max-width:44rem;margin:1.6rem auto clamp(2.6rem,6vw,3.6rem);font-size:.94rem;line-height:1.7;color:var(--muted)}
 .post-card{
   display:block;
   padding:1.45rem 1.45rem 1.35rem;

@@ -48,7 +48,7 @@ Not included: audit-level research across a whole site; implementation of the fi
 
 ## Fees
 
-- Monthly retainer: starts from EGP 3,000 per month, month to month with 30 days' notice.
+- Monthly retainer: starts from $100 per month, month to month with 30 days' notice.
 - Hourly consult and technical/local SEO audit: quoted on request, in EGP or USD.
 
 Every fee is confirmed in the written scope before any work starts. Once the audit is quoted its fee is fixed: it does not move because the list turns out to be longer. Anything outside the agreed scope is quoted separately before it starts.
