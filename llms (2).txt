@@ -47,11 +47,10 @@ Not included: audit-level research across a whole site; implementation of the fi
 
 ## Fees
 
-- Hourly consult: EGP 500 per hour, booked in one-hour blocks.
-- Technical and local SEO audit: EGP 2,000, one-off, fixed scope, ten working days.
-- Monthly retainer: EGP 3,000 per month, month to month with 30 days' notice.
+- Monthly retainer: starts from EGP 3,000 per month, month to month with 30 days' notice.
+- Hourly consult and technical/local SEO audit: quoted on request, in EGP or USD.
 
-Fees are quoted in EGP or USD, whichever suits the client, and confirmed in the written scope before any work starts. The audit fee is fixed: it does not move because the list turns out to be longer. Anything outside the agreed scope is quoted separately before it starts.
+Every fee is confirmed in the written scope before any work starts. Once the audit is quoted its fee is fixed: it does not move because the list turns out to be longer. Anything outside the agreed scope is quoted separately before it starts.
 
 ## How an engagement runs
 

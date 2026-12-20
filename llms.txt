@@ -48,11 +48,10 @@ Not included: audit-level research across a whole site; implementation of the fi
 
 ## Fees
 
-- Hourly consult: EGP 500 per hour, booked in one-hour blocks.
-- Technical and local SEO audit: EGP 2,000, one-off, fixed scope, ten working days.
-- Monthly retainer: EGP 3,000 per month, month to month with 30 days' notice.
+- Monthly retainer: starts from EGP 3,000 per month, month to month with 30 days' notice.
+- Hourly consult and technical/local SEO audit: quoted on request, in EGP or USD.
 
-Fees are quoted in EGP or USD, whichever suits the client, and confirmed in the written scope before any work starts. The audit fee is fixed: it does not move because the list turns out to be longer. Anything outside the agreed scope is quoted separately before it starts.
+Every fee is confirmed in the written scope before any work starts. Once the audit is quoted its fee is fixed: it does not move because the list turns out to be longer. Anything outside the agreed scope is quoted separately before it starts.
 
 ## How an engagement runs
 
@@ -131,11 +130,10 @@ Two editions of the same pieces: Google updates, what changed, and what to do ab
 
 ### الأسعار
 
-- ساعة استشارة: 500 جنيه مصري في الساعة، تُحجز في جلسات من ساعة.
-- أوديت SEO تقني ومحلي: 2,000 جنيه مصري، مرة واحدة، بنطاق ثابت، عشرة أيام عمل.
-- ريتينر شهري: 3,000 جنيه مصري في الشهر، شهرًا بشهر مع إشعار قبل 30 يومًا.
+- ريتينر شهري: يبدأ من 3,000 جنيه مصري في الشهر، شهرًا بشهر مع إشعار قبل 30 يومًا.
+- ساعة الاستشارة وأوديت SEO التقني والمحلي: السعر يُحدَّد عند الطلب، بالجنيه المصري أو بالدولار.
 
-الأسعار بالجنيه المصري أو بالدولار، أيهما يناسب العميل، وتُثبَّت في النطاق المكتوب قبل بدء أي عمل. أجر المراجعة ثابت ولا يتغير لأن القائمة طلعت أطول.
+كل سعر يُثبَّت في النطاق المكتوب قبل بدء أي عمل. أجر المراجعة ثابت بعد التسعير ولا يتغير لأن القائمة طلعت أطول.
 
 ### كيف يسير التعاون
 
