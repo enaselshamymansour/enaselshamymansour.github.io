@@ -78,7 +78,7 @@ a:hover{color:var(--accent-hover);text-decoration-thickness:2px}
 
 .header-inner{
   display:flex;align-items:center;justify-content:space-between;
-  gap:1rem;padding-block:1rem;
+  gap:1rem;padding-block:1rem;flex-wrap:wrap;
 }
 
 .brand{
@@ -91,7 +91,7 @@ a:hover{color:var(--accent-hover);text-decoration-thickness:2px}
 }
 .brand:hover{color:var(--ink);text-decoration:underline;text-underline-offset:.2em}
 
-.nav{display:flex;gap:.85rem}
+.nav{display:flex;gap:.85rem;flex-wrap:wrap;justify-content:flex-start;min-width:0}
 .nav a{
   font-size:.74rem;
   letter-spacing:.14em;
@@ -1456,3 +1456,220 @@ html[dir="rtl"] .wa-dock-label{text-align:right}
   .nav{flex-wrap:wrap;justify-content:flex-start;gap:.3rem .85rem}
   .nav a{padding-block:.35rem}
 }
+
+/* ==========================================================================
+   Added 2026-12-20 — «who I am» block at the top of both pages, and the lead
+   form at the end of the contact section. Nothing above this line was
+   restyled: the palette, type and spacing come from the same variables.
+   ========================================================================== */
+
+/* ---------- who I am ---------- */
+
+.section-intro{padding-block:clamp(2.1rem,5vw,3.2rem)}
+
+.intro-grid{display:grid;gap:1.3rem}
+
+.intro-kicker{
+  margin:0 0 .65rem;
+  font-size:.7rem;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  font-weight:700;
+  color:var(--muted);
+}
+
+.intro-head h2{
+  margin:0;
+  font-size:clamp(1.45rem,3.4vw,2rem);
+  line-height:1.24;
+  color:var(--ink);
+  max-width:26ch;
+}
+.intro-head h2::after{
+  content:"";display:block;width:64px;height:4px;border-radius:2px;
+  background:var(--teal);margin-top:.85rem;
+}
+
+.intro-lede{
+  margin:0 0 .75rem;
+  font-size:1.1rem;
+  line-height:1.6;
+  color:var(--body);
+  max-width:56ch;
+}
+.intro-body p{margin:0 0 .75rem;max-width:56ch}
+.intro-body p:last-of-type{margin-bottom:0}
+
+.intro-tags{
+  display:flex;flex-wrap:wrap;gap:.5rem;
+  margin:1.05rem 0 0;padding:0;list-style:none;
+}
+.intro-tags li{
+  padding:.32rem .8rem;
+  border:1px solid var(--rule-2);
+  border-radius:999px;
+  background:#fff;
+  color:var(--ink);
+  font-size:.86rem;
+  line-height:1.5;
+}
+
+@media (min-width:860px){
+  .intro-grid{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:3rem;align-items:start}
+  .intro-head{padding-top:.3rem}
+}
+
+html[dir="rtl"] .intro-kicker{letter-spacing:normal;font-size:.78rem}
+html[dir="rtl"] .intro-head h2{max-width:24ch;line-height:1.45}
+html[dir="rtl"] .intro-lede{line-height:1.85;max-width:50ch}
+html[dir="rtl"] .intro-body p{max-width:50ch}
+
+/* ---------- lead form ---------- */
+
+.lead-form{
+  margin:1.9rem 0 1.1rem;
+  padding:clamp(1.1rem,3.6vw,1.8rem);
+  background:#fff;
+  border:1px solid var(--rule);
+  border-radius:18px;
+  box-shadow:0 26px 56px -40px rgba(43,27,51,.7);
+  color:var(--body);
+  text-align:start;
+}
+.lead-form h3{
+  margin:0 0 .3rem;
+  font-size:1.16rem;
+  line-height:1.4;
+  color:var(--ink);
+}
+.lead-form .lf-intro{
+  margin:0 0 1.15rem;
+  font-size:.94rem;
+  line-height:1.6;
+  color:var(--muted);
+  max-width:58ch;
+}
+
+.lf-grid{display:grid;gap:.85rem 1rem}
+
+.lf-field{display:flex;flex-direction:column;gap:.3rem;margin:0}
+.lf-field label{
+  font-size:.89rem;
+  font-weight:600;
+  line-height:1.4;
+  color:var(--ink);
+}
+.lf-hint{font-weight:400;color:var(--muted)}
+
+.lf-field input,
+.lf-field select,
+.lf-field textarea{
+  font:inherit;
+  font-size:1rem;
+  line-height:1.5;
+  width:100%;
+  padding:.6rem .72rem;
+  color:var(--ink);
+  background:#FDFBFD;
+  border:1px solid var(--rule-2);
+  border-radius:10px;
+}
+.lf-field input[dir="ltr"]{text-align:left}
+.lf-field textarea{min-height:6.6rem;resize:vertical}
+.lf-field input:focus,
+.lf-field select:focus,
+.lf-field textarea:focus{
+  outline:none;
+  border-color:var(--accent);
+  box-shadow:0 0 0 3px rgba(177,96,255,.18);
+}
+
+.lf-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.1rem}
+.lf-actions .btn{font-size:.98rem}
+
+.lf-status{
+  margin:.85rem 0 0;
+  font-size:.93rem;
+  font-weight:600;
+  line-height:1.5;
+  color:var(--accent-hover);
+}
+.lf-status:empty{display:none}
+.lf-status.is-error{color:#B3261E}
+.lf-field input.lf-bad,
+.lf-field textarea.lf-bad,
+.lf-field select.lf-bad{border-color:#C0504D;background:#FFF8F7}
+
+.lf-note{
+  margin:.9rem 0 0;
+  font-size:.85rem;
+  line-height:1.55;
+  color:var(--muted);
+  max-width:60ch;
+}
+
+@media (min-width:700px){
+  .lf-grid{grid-template-columns:1fr 1fr}
+  .lf-full{grid-column:1 / -1}
+}
+
+html[dir="rtl"] .lead-form h3{line-height:1.55}
+html[dir="rtl"] .lf-field label{line-height:1.6}
+
+@media print{
+  .lead-form,.section-intro .intro-tags{display:none}
+}
+
+/* the ghost button sits on the white form card, inside the dark contact
+   section, so it needs the light-card colours back */
+.lead-form .btn-ghost,
+.lead-form .btn-ghost:hover,
+.lead-form .btn-ghost:focus-visible{
+  background:#fff;color:var(--ink);border-color:var(--rule-2);
+}
+.lead-form .btn-ghost:hover{border-color:var(--accent);color:var(--accent-hover)}
+.lf-actions .btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:2.9rem}
+
+/* ---------- Arabic retainer offer (expires 2027-01-10) ----------
+   The markup ships the normal price. The offer only appears when the head
+   script adds .offer-on to <html>, which it stops doing after the deadline. */
+.pv-offer{display:none}
+.pv-base{display:inline}
+.price-offer{display:none}
+html.offer-on .pv-offer{display:inline}
+html.offer-on .pv-base{display:none}
+html.offer-on .price-offer{
+  display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;
+  margin:.65rem 0 0;
+  font-size:.9rem;line-height:1.6;
+  color:var(--muted);
+}
+.price-badge{
+  display:inline-block;
+  padding:.2rem .62rem;
+  border-radius:999px;
+  background:linear-gradient(90deg,#B160FF,#FF8F65);
+  color:#fff;
+  font-weight:700;
+  font-size:.82rem;
+  line-height:1.6;
+}
+.price-until{font-weight:600;color:var(--ink)}
+.price-old{color:var(--muted);text-decoration:line-through;text-decoration-thickness:1px}
+
+/* the contact section is a two-column grid on desktop; the form is a third
+   child, so it has to span both columns instead of sitting in the narrow one */
+.section-dark .lead-form{grid-column:1 / -1}
+
+/* ---------- article figures + blog list ---------- */
+
+.post-figure{margin:1.7rem 0}
+.post-figure img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--rule)}
+.post-figure figcaption{margin-top:.6rem;font-size:.88rem;color:var(--muted);line-height:1.6}
+.post-list{list-style:none;padding:0;margin:1.6rem 0 0;display:grid;gap:1.5rem}
+.post-item{border-top:1px solid var(--rule);padding-top:1.2rem}
+.post-item h2{font-size:1.24rem;line-height:1.45;margin:.15rem 0 .45rem}
+.post-item h2 a{color:var(--ink);text-decoration:none}
+.post-item h2 a:hover{text-decoration:underline;text-decoration-color:var(--accent-light)}
+.post-item p{margin:0 0 .55rem;color:var(--body)}
+.post-item .post-meta{margin:0;color:var(--muted);font-size:.86rem}
