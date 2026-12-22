@@ -1,18 +1,8 @@
 /* Enas Elshamy — one stylesheet, light theme, no webfonts, no framework */
 
+/* Type and measure. The colours live in one place further down, under
+   «brand palette», so there is a single source for each value. */
 :root{
-  --ink:#0E1A24;
-  --ink-2:#1B2C3A;
-  --body:#1E2C38;
-  --muted:#55606B;
-  --paper:#FBF9F4;
-  --paper-2:#F4F0E7;
-  --card:#FFFFFF;
-  --rule:#DAD3C4;
-  --rule-2:#B9B0A0;
-  --accent:#0B5F63;
-  --accent-hover:#08494C;
-  --accent-light:#8FD3CE;
   --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --measure:62ch;
@@ -143,7 +133,7 @@ a:hover{color:var(--accent-hover);text-decoration-thickness:2px}
   font-style:italic;
   font-size:clamp(1.12rem,3.4vw,1.5rem);
   line-height:1.3;
-  color:var(--accent);
+  color:var(--accent-ink);
 }
 
 .hero h1{
@@ -491,7 +481,7 @@ h2{
   letter-spacing:.15em;
   text-transform:uppercase;
   font-weight:600;
-  color:var(--accent);
+  color:var(--accent-ink);
 }
 
 .tier-name{
@@ -870,6 +860,7 @@ h2{
 
 
 /* ---------- brand update: video palette ---------- */
+/* ---------- brand palette (the only place these values are defined) ---------- */
 :root{
   --ink:#2B1B33;
   --ink-2:#3B2A45;
@@ -880,10 +871,14 @@ h2{
   --card:#FFFFFF;
   --rule:#EEE6F2;
   --rule-2:#D8C9DE;
+  /* decoration: rules, borders, fills, the logo */
   --accent:#B160FF;
   --accent-hover:#9B47F0;
   --accent-light:#E8DCEA;
-  --teal:#B160FF;
+  /* text: the same purple, dark enough to pass 4.5:1 on the paper */
+  --accent-ink:#7A2ED6;
+  --link:#7A2ED6;
+  --link-hover:#5F1FB0;
 }
 html{background:#FBF5F5}
 body{
@@ -895,7 +890,7 @@ body{
 .brand-mark{width:22px;height:22px;flex:none}
 .section-head h2::after{
   content:"";display:block;width:64px;height:4px;border-radius:2px;
-  background:var(--teal);margin-top:.8rem;
+  background:var(--accent);margin-top:.8rem;
 }
 .section-dark h2::after{background:#C79BFF}
 .btn{
@@ -907,11 +902,11 @@ body{
 .btn-ghost{background:transparent;color:var(--ink);border-color:var(--rule-2);box-shadow:none}
 .btn-ghost:hover{background:#fff;color:var(--ink);border-color:var(--accent)}
 .tier{border-radius:20px;border-color:var(--rule);box-shadow:0 22px 44px -34px rgba(43,27,51,.45)}
-.tier-tag{color:var(--accent)}
+.tier-tag{color:var(--accent-ink)}
 .portrait{border-radius:22px;box-shadow:0 26px 52px -36px rgba(43,27,51,.5)}
 .portrait img{border-radius:16px}
 .num{
-  background:linear-gradient(90deg,#B160FF,#FF8F65);
+  background:linear-gradient(90deg,#7A2ED6,#A34A1E);
   -webkit-background-clip:text;background-clip:text;color:transparent;
 }
 .svc li::before,.findings li::before{color:var(--accent)}
@@ -1105,7 +1100,7 @@ html[dir="rtl"] .blog-head h1{line-height:1.4}
   transition:border-color .15s ease,transform .15s ease;
 }
 .post-card:hover{border-color:var(--rule-2);transform:translateY(-1px)}
-.post-card-kicker{margin:0 0 .5rem;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+.post-card-kicker{margin:0 0 .5rem;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;font-weight:600;color:var(--accent-ink)}
 .post-card-title{
   margin:0;
   font-family:var(--serif);
@@ -1126,7 +1121,7 @@ html[dir="rtl"] .post-card-excerpt{line-height:1.85}
 
 .post{max-width:44rem;margin-inline:auto;padding-block:clamp(1.2rem,3.2vw,1.9rem) clamp(2.4rem,6vw,3.6rem)}
 .post-head{display:grid;gap:.65rem}
-.post-kicker{margin:0;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+.post-kicker{margin:0;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;font-weight:600;color:var(--accent-ink)}
 .post-title{
   margin:0;
   font-family:var(--serif);
@@ -1162,7 +1157,7 @@ html[dir="rtl"] .post-body .post-lead{line-height:1.9}
 html[dir="rtl"] .post-body h2{line-height:1.5}
 .post-body h2::after{
   content:"";display:block;width:42px;height:3px;border-radius:2px;
-  background:var(--teal);margin-top:.55rem;
+  background:var(--accent);margin-top:.55rem;
 }
 .post-body ul,.post-body ol{margin:0 0 1.2em;padding-inline-start:1.3rem;max-width:var(--measure)}
 .post-body li{margin:0 0 .55em;line-height:1.72}
@@ -1236,7 +1231,7 @@ html[dir="rtl"] .post-body li{line-height:1.9}
   border-radius:16px;
   max-width:var(--measure);
 }
-.post-toc p{margin:0 0 .55rem;font-size:.69rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+.post-toc p{margin:0 0 .55rem;font-size:.69rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--accent-ink)}
 .post-toc ol{
   list-style:none;counter-reset:toc;
   margin:0;padding:0;
@@ -1289,7 +1284,7 @@ html[dir="rtl"] .post-body li{line-height:1.9}
 html[dir="rtl"] .post-author p{line-height:1.85}
 
 .post-related{margin:1.5rem 0 0;max-width:var(--measure)}
-.post-related-title{margin:0;font-size:.69rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+.post-related-title{margin:0;font-size:.69rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--accent-ink)}
 .post-related ul{list-style:none;margin:.5rem 0 0;padding:0;display:grid;gap:.4rem;font-size:.94rem;line-height:1.6}
 .post-related li{margin:0;line-height:1.6}
 
@@ -1487,7 +1482,7 @@ html[dir="rtl"] .wa-dock-label{text-align:right}
 }
 .intro-head h2::after{
   content:"";display:block;width:64px;height:4px;border-radius:2px;
-  background:var(--teal);margin-top:.85rem;
+  background:var(--accent);margin-top:.85rem;
 }
 
 .intro-lede{
@@ -1648,7 +1643,7 @@ html.offer-on .price-offer{
   display:inline-block;
   padding:.2rem .62rem;
   border-radius:999px;
-  background:linear-gradient(90deg,#B160FF,#FF8F65);
+  background:linear-gradient(90deg,#7A2ED6,#A34A1E);
   color:#fff;
   font-weight:700;
   font-size:.82rem;
@@ -1673,3 +1668,77 @@ html.offer-on .price-offer{
 .post-item h2 a:hover{text-decoration:underline;text-decoration-color:var(--accent-light)}
 .post-item p{margin:0 0 .55rem;color:var(--body)}
 .post-item .post-meta{margin:0;color:var(--muted);font-size:.86rem}
+
+/* ==========================================================================
+   Added 2026-12-22 — phone pass.
+   A shorter sticky header, packages you can scan and jump into, text links
+   with enough contrast on the paper background, and bigger tap targets.
+   Palette, type and spacing still come from the variables above; nothing here
+   is a new identity, only a tighter one on a 390px screen.
+   ========================================================================== */
+
+/* ---------- text links ---------- */
+.prose a:not(.btn),.post-body a:not(.btn),.post-related a,.intro-body a:not(.btn),.tier-cta a,.post-author a,.crumbs a,.post-lead a,.tiers-note a{color:var(--link)}
+.prose a:not(.btn):hover,.post-body a:not(.btn):hover,.post-related a:hover,.intro-body a:not(.btn):hover,.tier-cta a:hover,.post-author a:hover,.crumbs a:hover,.post-lead a:hover,.tiers-note a:hover{color:var(--link-hover)}
+/* buttons keep their own colours */
+.post-body .btn,.post-body .btn-wa,.prose .btn-wa{color:#fff}
+.post-body .btn-ghost,.prose .btn-ghost{color:var(--ink)}
+.post-body .btn-ghost:hover,.prose .btn-ghost:hover{color:var(--ink)}
+.prose-dark a,.section-dark .prose a{color:#E8DCEA}
+.prose-dark a:hover,.section-dark .prose a:hover{color:#fff}
+
+/* ---------- header on phones: two short rows, one scrollable strip ---------- */
+@media (max-width:899px){
+  .site-header .header-inner{flex-wrap:wrap;gap:.25rem 0;padding-block:.5rem}
+  .brand{font-size:.98rem;margin-inline-end:auto}
+  .brand-mark{width:18px;height:18px}
+  .nav{flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;gap:.62rem;padding:.1rem 0 .15rem;
+    scrollbar-width:none;-webkit-overflow-scrolling:touch;
+    -webkit-mask-image:linear-gradient(to right,#000 calc(100% - 20px),transparent 100%);
+    mask-image:linear-gradient(to right,#000 calc(100% - 20px),transparent 100%)}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a,.nav-current{font-size:.64rem;letter-spacing:.045em;padding-block:.3rem;white-space:nowrap}
+  /* the language pill stays pinned to the end of the strip while the links scroll under it */
+  .nav a.lang-switch{font-size:.63rem;letter-spacing:.01em;padding:.28rem .5rem;flex:none;
+    position:sticky;inset-inline-end:-2px;background:var(--paper);
+    box-shadow:-9px 0 9px -7px rgba(43,27,51,.25)}
+  html[dir="rtl"] .nav{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 20px),transparent 100%);
+    mask-image:linear-gradient(to left,#000 calc(100% - 20px),transparent 100%)}
+}
+@media (max-width:639px){
+  /* the two in-page anchors step out of the strip so the pages that sell fit */
+  .nav a[href$="#process"]{display:none}
+  .section{scroll-margin-top:6.4rem}
+  .crumbs ol{font-size:.78rem}
+  .footer-links a{padding-block:.35rem}
+}
+
+/* ---------- packages: jump chips, a start-here card, tappable CTAs ---------- */
+.tier-jump{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.15rem 0 0}
+.tier-jump a{display:inline-flex;align-items:center;gap:.35rem;padding:.5rem .95rem;
+  border:1px solid var(--rule-2);border-radius:999px;background:var(--card);
+  font-size:.79rem;font-weight:600;letter-spacing:.01em;color:var(--ink);text-decoration:none}
+.tier-jump a:hover,.tier-jump a:focus-visible{border-color:var(--link);color:var(--link);text-decoration:none}
+.tier{position:relative;scroll-margin-top:6.5rem}
+.tier-flag{position:absolute;top:-.68rem;inset-inline-end:1.1rem;margin:0;
+  padding:.22rem .62rem;border-radius:999px;background:var(--accent-hover);color:#fff;
+  font-size:.63rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;line-height:1.5}
+.tier.is-start{border-color:var(--accent)}
+@media (max-width:859px){
+  .tier{padding:1.3rem 1.1rem}
+  .tier-block li{font-size:.9rem}
+  .tier-time{font-size:.88rem}
+  .tier-cta{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .9rem}
+  .tier-cta a:first-child{display:inline-flex;align-items:center;justify-content:center;width:100%;
+    padding:.8rem 1rem;border-radius:999px;background:var(--ink);color:var(--paper);
+    font-weight:600;font-size:.92rem;text-decoration:none}
+  .tier-cta a:first-child:hover{background:#3B2A45;color:#fff}
+  .tier-cta a:not(:first-child){font-size:.85rem}
+}
+
+/* ---------- the "by the kind of business" row under the services list ---------- */
+.svc-types{margin:1.6rem 0 0;padding-top:1.1rem;border-top:1px solid var(--rule)}
+.svc-types p{margin:0;font-size:.93rem;line-height:2;color:var(--muted)}
+.svc-types a{display:inline-block;margin-inline-end:.15rem;padding:.18rem .6rem;border:1px solid var(--rule-2);
+  border-radius:999px;font-size:.83rem;font-weight:600;color:var(--ink);text-decoration:none;white-space:nowrap}
+.svc-types a:hover,.svc-types a:focus-visible{border-color:var(--link);color:var(--link);text-decoration:none}

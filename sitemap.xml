@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://enaselshamymansour.github.io/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/"/>
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://enaselshamymansour.github.io/ar/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/"/>
@@ -20,16 +20,8 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/"/>
   </url>
   <url>
-    <loc>https://enaselshamymansour.github.io/ar/seo-consultant-egypt.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/seo-consultant-egypt.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/ar/seo-consultant-egypt.html"/>
-  </url>
-  <url>
     <loc>https://enaselshamymansour.github.io/services/seo-audit/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/services/seo-audit/"/>
@@ -38,7 +30,7 @@
   </url>
   <url>
     <loc>https://enaselshamymansour.github.io/ar/services/seo-audit/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/services/seo-audit/"/>
@@ -47,79 +39,97 @@
   </url>
   <url>
     <loc>https://enaselshamymansour.github.io/services/seo-for-dentists/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/services/seo-for-dentists/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/services/seo-for-clinics/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/services/seo-for-dentists/"/>
   </url>
   <url>
     <loc>https://enaselshamymansour.github.io/ar/services/seo-for-clinics/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/services/seo-for-dentists/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/services/seo-for-clinics/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/ar/services/seo-for-clinics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/services/seo-for-dentists/"/>
   </url>
   <url>
-    <loc>https://enaselshamymansour.github.io/ar/services/seo-prices-egypt/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://enaselshamymansour.github.io/services/seo-for-ecommerce/</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/services/seo-prices-egypt/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/ar/services/seo-prices-egypt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/services/seo-for-ecommerce/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/services/seo-for-ecommerce/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/services/seo-for-ecommerce/"/>
   </url>
   <url>
     <loc>https://enaselshamymansour.github.io/ar/services/seo-for-ecommerce/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/services/seo-for-ecommerce/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/services/seo-for-ecommerce/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/ar/services/seo-for-ecommerce/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/services/seo-for-ecommerce/"/>
+  </url>
+  <url>
+    <loc>https://enaselshamymansour.github.io/services/seo-for-restaurants/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/services/seo-for-restaurants/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/services/seo-for-restaurants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/services/seo-for-restaurants/"/>
   </url>
   <url>
     <loc>https://enaselshamymansour.github.io/ar/services/seo-for-restaurants/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/services/seo-for-restaurants/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/services/seo-for-restaurants/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/ar/services/seo-for-restaurants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/services/seo-for-restaurants/"/>
+  </url>
+  <url>
+    <loc>https://enaselshamymansour.github.io/services/seo-for-training-centers/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/services/seo-for-training-centers/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/services/seo-for-training-centers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/services/seo-for-training-centers/"/>
   </url>
   <url>
     <loc>https://enaselshamymansour.github.io/ar/services/seo-for-training-centers/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/services/seo-for-training-centers/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/services/seo-for-training-centers/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/ar/services/seo-for-training-centers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/services/seo-for-training-centers/"/>
   </url>
   <url>
-    <loc>https://enaselshamymansour.github.io/ar/blog/seo-cost-egypt/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://enaselshamymansour.github.io/services/seo-prices-egypt/</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/blog/seo-cost-egypt/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/ar/blog/seo-cost-egypt/"/>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/services/seo-prices-egypt/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/services/seo-prices-egypt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/services/seo-prices-egypt/"/>
   </url>
   <url>
-    <loc>https://enaselshamymansour.github.io/ar/blog/how-to-choose-seo-company/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://enaselshamymansour.github.io/ar/services/seo-prices-egypt/</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/blog/how-to-choose-seo-company/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/ar/blog/how-to-choose-seo-company/"/>
-  </url>
-  <url>
-    <loc>https://enaselshamymansour.github.io/ar/blog/what-actually-moves-seo/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/blog/what-actually-moves-seo/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/ar/blog/what-actually-moves-seo/"/>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/services/seo-prices-egypt/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/services/seo-prices-egypt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/services/seo-prices-egypt/"/>
   </url>
   <url>
     <loc>https://enaselshamymansour.github.io/blog/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/blog/"/>
@@ -128,7 +138,7 @@
   </url>
   <url>
     <loc>https://enaselshamymansour.github.io/ar/blog/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/blog/"/>
@@ -137,7 +147,7 @@
   </url>
   <url>
     <loc>https://enaselshamymansour.github.io/blog/google-december-2026-core-update/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/blog/google-december-2026-core-update/"/>
@@ -146,11 +156,63 @@
   </url>
   <url>
     <loc>https://enaselshamymansour.github.io/ar/blog/google-december-2026-core-update/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/blog/google-december-2026-core-update/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/blog/google-december-2026-core-update/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/blog/google-december-2026-core-update/"/>
+  </url>
+  <url>
+    <loc>https://enaselshamymansour.github.io/blog/how-to-choose-seo-company/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/blog/how-to-choose-seo-company/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/blog/how-to-choose-seo-company/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/blog/how-to-choose-seo-company/"/>
+  </url>
+  <url>
+    <loc>https://enaselshamymansour.github.io/ar/blog/how-to-choose-seo-company/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/blog/how-to-choose-seo-company/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/blog/how-to-choose-seo-company/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/blog/how-to-choose-seo-company/"/>
+  </url>
+  <url>
+    <loc>https://enaselshamymansour.github.io/blog/what-actually-moves-seo/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/blog/what-actually-moves-seo/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/blog/what-actually-moves-seo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/blog/what-actually-moves-seo/"/>
+  </url>
+  <url>
+    <loc>https://enaselshamymansour.github.io/ar/blog/what-actually-moves-seo/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/blog/what-actually-moves-seo/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/blog/what-actually-moves-seo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/blog/what-actually-moves-seo/"/>
+  </url>
+  <url>
+    <loc>https://enaselshamymansour.github.io/ar/seo-consultant-egypt/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/seo-consultant-egypt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/ar/seo-consultant-egypt/"/>
+  </url>
+  <url>
+    <loc>https://enaselshamymansour.github.io/ar/blog/seo-cost-egypt/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/blog/seo-cost-egypt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/ar/blog/seo-cost-egypt/"/>
   </url>
 </urlset>

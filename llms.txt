@@ -36,6 +36,22 @@ Not included: implementing the fixes (that is the retainer, or the client's deve
 
 Page: https://enaselshamymansour.github.io/services/seo-for-dentists/ . For dental practices in the US: one page per treatment and per location, the Google Business Profile and the map pack, reviews and replies, structured data, and the measurement in Search Console and GA4. The work starts with the audit, then either a monthly retainer from $100 or a fix-and-hand-over to the practice's developer.
 
+### SEO for online stores
+
+Page: https://enaselshamymansour.github.io/services/seo-for-ecommerce/ . For ecommerce stores: one page per product with options rather than one per colour, a category page that carries text and links, filter URLs that stop duplicating the catalogue, product structured data, image weight and speed on a phone, and the measurement in Search Console and GA4.
+
+### SEO for restaurants
+
+Page: https://enaselshamymansour.github.io/services/seo-for-restaurants/ . For restaurants and cafes: a Business Profile whose category, hours and services match the site, the menu written as text on the site so dishes and prices can be read, one page per branch, real photographs, review replies, and calls and direction requests measured.
+
+### SEO for training centres
+
+Page: https://enaselshamymansour.github.io/services/seo-for-training-centers/ . For training centres and academies: one page per course rather than per intake, next dates kept current inside the page, a visible last-updated date, enrolment measured from the course page to the form, and no duplicate pages between months.
+
+### SEO prices in Egypt
+
+Page: https://enaselshamymansour.github.io/services/seo-prices-egypt/ . The four things that set an SEO price (pages, competition, who implements, how long), the difference between an audit, a retainer and an hourly consult, what she charges (the retainer from $100 a month; the audit and the consult quoted after seeing the site), the signs of an inflated proposal, and how to budget for three to six months.
+
 ### Monthly SEO retainer
 
 Ongoing, month to month, with 30 days' notice. She keeps working the list: the technical fixes, the on-page changes and the local work, shipped and checked, with a short note each month. Plan on three to six months before the work settles into maintenance.
@@ -114,6 +130,8 @@ Enas is looking for a remote senior SEO role and takes a small number of freelan
 Two editions of the same pieces: Google updates, what changed, and what to do about it.
 
 - Google December 2026 core update: what changed and what to do — https://enaselshamymansour.github.io/blog/google-december-2026-core-update/ (19 December 2026). Google's core update for December 2026 finished on 18 December, 17 days after the rollout began on 2 December. The page carries the dated timeline (24 November announcement, 2 December start, the 8-9 December spam update, the 12-13 December volatility peak, the 16 December confirmation, the 18 December completion), the difference between a core update and a spam update, the three Search Console steps that show whether a site moved, four fixes in order, and the January 2027 update Google has announced.
+- How to choose an SEO company: the questions to ask, and the promises to walk away from — https://enaselshamymansour.github.io/blog/how-to-choose-seo-company/ (22 December 2026). A buying guide: the signs of a company worth paying, five questions to ask before paying (who implements, how many pages and hours, who writes the content, what is measured, what is excluded), six promises that should end the conversation, and how to compare two proposals on five rows.
+- What actually moves SEO: indexing, ranking, content and AI answers — https://enaselshamymansour.github.io/blog/what-actually-moves-seo/ (22 December 2026). Why indexing comes before ranking, the three stages (crawling, indexing, ranking) as three different problems, what makes a page rank, when internal links and structured data matter, what changes with AI answers (and why Google says no special writing is required), and what does not help.
 - All articles: https://enaselshamymansour.github.io/blog/
 - The same article in Arabic: https://enaselshamymansour.github.io/ar/blog/google-december-2026-core-update/
 
@@ -190,6 +208,12 @@ Two editions of the same pieces: Google updates, what changed, and what to do ab
 - Home: https://enaselshamymansour.github.io/
 - SEO audit service (English): https://enaselshamymansour.github.io/services/seo-audit/
 - SEO audit service (Arabic): https://enaselshamymansour.github.io/ar/services/seo-audit/
+- SEO for online stores (English): https://enaselshamymansour.github.io/services/seo-for-ecommerce/
+- SEO for restaurants (English): https://enaselshamymansour.github.io/services/seo-for-restaurants/
+- SEO for training centres (English): https://enaselshamymansour.github.io/services/seo-for-training-centers/
+- SEO prices in Egypt (English): https://enaselshamymansour.github.io/services/seo-prices-egypt/
+- Article: how to choose an SEO company — https://enaselshamymansour.github.io/blog/how-to-choose-seo-company/
+- Article: what actually moves SEO — https://enaselshamymansour.github.io/blog/what-actually-moves-seo/
 - SEO for dentists (English): https://enaselshamymansour.github.io/services/seo-for-dentists/
 - سيو للعيادات (Arabic): https://enaselshamymansour.github.io/ar/services/seo-for-clinics/
 - أسعار خدمات السيو في مصر (Arabic): https://enaselshamymansour.github.io/ar/services/seo-prices-egypt/
