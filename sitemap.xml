@@ -215,4 +215,44 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/blog/seo-cost-egypt/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/ar/blog/seo-cost-egypt/"/>
   </url>
+  <url>
+    <loc>https://enaselshamymansour.github.io/blog/aeo-vs-geo-vs-seo/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/blog/aeo-vs-geo-vs-seo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/blog/aeo-vs-geo-vs-seo/"/>
+  </url>
+  <url>
+    <loc>https://enaselshamymansour.github.io/blog/google-business-profile-optimization/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enaselshamymansour.github.io/blog/google-business-profile-optimization/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/blog/google-business-profile-optimization/"/>
+  </url>
+  <url>
+    <loc>https://enaselshamymansour.github.io/ar/blog/ai-search-visibility/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/blog/ai-search-visibility/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/ar/blog/ai-search-visibility/"/>
+  </url>
+  <url>
+    <loc>https://enaselshamymansour.github.io/ar/blog/local-seo-guide/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/blog/local-seo-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/ar/blog/local-seo-guide/"/>
+  </url>
+  <url>
+    <loc>https://enaselshamymansour.github.io/ar/blog/ecommerce-seo/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://enaselshamymansour.github.io/ar/blog/ecommerce-seo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enaselshamymansour.github.io/ar/blog/ecommerce-seo/"/>
+  </url>
 </urlset>

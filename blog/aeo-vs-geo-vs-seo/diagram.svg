@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520" role="img" aria-labelledby="t">
+<title id="t">SEO, AEO and GEO: what you earn</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B160FF"/><stop offset="1" stop-color="#FF8F65"/></linearGradient><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#B160FF"/></marker></defs>
+<rect width="1100" height="520" fill="#FBF5F5"/>
+
+<rect x="55" y="70" width="310" height="330" rx="20" fill="#FFFFFF" stroke="#EEE6F2" stroke-width="2"/>
+<rect x="55" y="70" width="310" height="12" rx="6" fill="url(#g)"/>
+<text x="210" y="200" font-family="system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif" font-size="52" font-weight="700" fill="#2B1B33" text-anchor="middle">SEO</text>
+<text x="210" y="260" font-family="system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif" font-size="26" font-weight="600" fill="#6E5A78" text-anchor="middle">the click</text>
+<text x="210" y="330" font-family="system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif" font-size="22" font-weight="400" fill="#6E5A78" text-anchor="middle">you earn</text>
+<rect x="395" y="70" width="310" height="330" rx="20" fill="#FFFFFF" stroke="#EEE6F2" stroke-width="2"/>
+<rect x="395" y="70" width="310" height="12" rx="6" fill="url(#g)"/>
+<text x="550" y="200" font-family="system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif" font-size="52" font-weight="700" fill="#2B1B33" text-anchor="middle">AEO</text>
+<text x="550" y="260" font-family="system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif" font-size="26" font-weight="600" fill="#6E5A78" text-anchor="middle">the answer</text>
+<text x="550" y="330" font-family="system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif" font-size="22" font-weight="400" fill="#6E5A78" text-anchor="middle">you earn</text>
+<rect x="735" y="70" width="310" height="330" rx="20" fill="#FFFFFF" stroke="#EEE6F2" stroke-width="2"/>
+<rect x="735" y="70" width="310" height="12" rx="6" fill="url(#g)"/>
+<text x="890" y="200" font-family="system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif" font-size="52" font-weight="700" fill="#2B1B33" text-anchor="middle">GEO</text>
+<text x="890" y="260" font-family="system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif" font-size="26" font-weight="600" fill="#6E5A78" text-anchor="middle">the mention</text>
+<text x="890" y="330" font-family="system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif" font-size="22" font-weight="400" fill="#6E5A78" text-anchor="middle">you earn</text>
+</svg>

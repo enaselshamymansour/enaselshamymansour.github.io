@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520" role="img" aria-labelledby="t">
+<title id="t">أي صفحة في المتجر بتجاوب أي بحث</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B160FF"/><stop offset="1" stop-color="#FF8F65"/></linearGradient><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#B160FF"/></marker></defs>
+<rect width="1100" height="520" fill="#FBF5F5"/>
+
+<rect x="370" y="50" width="360" height="90" rx="20" fill="#F7F1FA" stroke="#EEE6F2" stroke-width="2"/>
+<text x="550" y="108" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif" font-size="30" font-weight="700" fill="#2B1B33" text-anchor="middle">الصفحة الرئيسية</text>
+<line x1="550" y1="140" x2="890" y2="200" stroke="#B160FF" stroke-width="4" marker-end="url(#a)"/>
+<rect x="740" y="205" width="300" height="150" rx="20" fill="#FFFFFF" stroke="#EEE6F2" stroke-width="2"/>
+<text x="890" y="292" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif" font-size="40" font-weight="700" fill="#2B1B33" text-anchor="middle">التصنيف</text>
+<line x1="550" y1="140" x2="560" y2="200" stroke="#B160FF" stroke-width="4" marker-end="url(#a)"/>
+<rect x="410" y="205" width="300" height="150" rx="20" fill="#FFFFFF" stroke="#EEE6F2" stroke-width="2"/>
+<text x="560" y="292" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif" font-size="40" font-weight="700" fill="#2B1B33" text-anchor="middle">المنتج</text>
+<line x1="550" y1="140" x2="230" y2="200" stroke="#B160FF" stroke-width="4" marker-end="url(#a)"/>
+<rect x="80" y="205" width="300" height="150" rx="20" fill="#FFFFFF" stroke="#EEE6F2" stroke-width="2"/>
+<text x="230" y="292" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif" font-size="40" font-weight="700" fill="#2B1B33" text-anchor="middle">المقال</text>
+<rect x="60" y="395" width="980" height="80" rx="20" fill="#F7F1FA" stroke="#EEE6F2" stroke-width="2"/>
+<text x="1000" y="447" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif" font-size="28" font-weight="700" fill="#7A2ED6" text-anchor="start">لينك داخلي في الاتجاهين</text>
+</svg>

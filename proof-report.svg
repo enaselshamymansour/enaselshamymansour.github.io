@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Sample page of the audit report format: a priority column, a finding, and the evidence for it, with the client name covered">
+  <defs>
+    <linearGradient id="mk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B160FF"/>
+      <stop offset="1" stop-color="#FF8F65"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" fill="#FBF5F5"/>
+  <rect x="40" y="34" width="880" height="532" rx="6" fill="#FFFFFF" stroke="#EEE6F2" stroke-width="2"/>
+
+  <!-- header of the report page -->
+  <g>
+    <rect x="76" y="70" width="10" height="26" rx="5" fill="url(#mk)"/>
+    <rect x="92" y="70" width="10" height="26" rx="5" fill="url(#mk)" opacity=".85"/>
+    <rect x="108" y="70" width="10" height="26" rx="5" fill="url(#mk)" opacity=".7"/>
+    <text x="136" y="89" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#2B1B33">Technical &amp; local SEO audit</text>
+    <text x="884" y="89" text-anchor="end" font-family="system-ui, Arial, sans-serif" font-size="13" fill="#6E5A78">page 4 of 12</text>
+  </g>
+  <line x1="76" y1="112" x2="884" y2="112" stroke="#EEE6F2" stroke-width="2"/>
+
+  <!-- client line, covered -->
+  <text x="76" y="146" font-family="system-ui, Arial, sans-serif" font-size="13" fill="#6E5A78">Prepared for</text>
+  <rect x="176" y="132" width="196" height="18" rx="3" fill="#2B1B33"/>
+  <text x="384" y="146" font-family="system-ui, Arial, sans-serif" font-size="13" fill="#6E5A78">· 4 December 2026</text>
+
+  <!-- table header -->
+  <rect x="76" y="176" width="808" height="34" rx="3" fill="#F7F1FA"/>
+  <text x="94" y="198" font-family="system-ui, Arial, sans-serif" font-size="12" letter-spacing="1.4" fill="#3A2B42">PRIORITY</text>
+  <text x="200" y="198" font-family="system-ui, Arial, sans-serif" font-size="12" letter-spacing="1.4" fill="#3A2B42">FINDING</text>
+  <text x="640" y="198" font-family="system-ui, Arial, sans-serif" font-size="12" letter-spacing="1.4" fill="#3A2B42">EVIDENCE</text>
+
+  <!-- rows -->
+  <g font-family="system-ui, Arial, sans-serif" font-size="14" fill="#3A2B42">
+    <rect x="94" y="228" width="26" height="26" rx="13" fill="#7A2ED6"/>
+    <text x="107" y="246" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="200" y="246">Phone number in the markup</text>
+    <text x="640" y="246" fill="#6E5A78">tel: on the page</text>
+    <line x1="76" y1="268" x2="884" y2="268" stroke="#EEE6F2"/>
+
+    <rect x="94" y="284" width="26" height="26" rx="13" fill="#7A2ED6" opacity=".8"/>
+    <text x="107" y="302" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="200" y="302">Opening hours contradict the profile</text>
+    <text x="640" y="302" fill="#6E5A78">GBP vs page</text>
+    <line x1="76" y1="324" x2="884" y2="324" stroke="#EEE6F2"/>
+
+    <rect x="94" y="340" width="26" height="26" rx="13" fill="#7A2ED6" opacity=".6"/>
+    <text x="107" y="358" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="200" y="358">Duplicate analytics tag</text>
+    <text x="640" y="358" fill="#6E5A78">12 pages</text>
+    <line x1="76" y1="380" x2="884" y2="380" stroke="#EEE6F2"/>
+
+    <rect x="94" y="396" width="26" height="26" rx="13" fill="#7A2ED6" opacity=".4"/>
+    <text x="107" y="414" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="200" y="414">Review markup with no source</text>
+    <text x="640" y="414" fill="#6E5A78">schema block</text>
+  </g>
+
+  <!-- redaction bar over the client name is the dark rect at the top; footer note -->
+  <line x1="76" y1="470" x2="884" y2="470" stroke="#EEE6F2" stroke-width="2"/>
+  <text x="76" y="498" font-family="system-ui, Arial, sans-serif" font-size="13" fill="#6E5A78">Every item carries the URL, what I saw, and the fix to apply.</text>
+  <rect x="76" y="516" width="300" height="8" rx="4" fill="#EEE6F2"/>
+  <rect x="76" y="532" width="196" height="8" rx="4" fill="#EEE6F2"/>
+</svg>
