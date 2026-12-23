@@ -1,19 +1,25 @@
-# Enas Elshamy — Senior SEO Specialist
+# Enas Elshamy — Senior SEO Consultant
 
-> Enas Elshamy is a senior SEO specialist based in Cairo, Egypt, with eight years in technical and local SEO. She audits a site the way a customer uses it and the way a crawler reads it, then fixes what is broken in priority order. She works remotely with clients in the United States and Egypt, in English and Arabic. Most engagements start with a fixed-scope audit.
+> Enas Elshamy is a senior SEO consultant based in Cairo, Egypt, with eight years in technical and local SEO. She audits a site the way a customer uses it and the way a crawler reads it, then fixes what is broken in priority order. She works remotely with clients in the United States and Egypt, in English and Arabic. Most engagements start with a fixed-scope audit.
 
 ## Profile
 
 - Name: Enas Elshamy (also written Enas Elshamy Mansour)
-- Job title: Senior SEO Specialist
+- Job title: Senior SEO Consultant
 - Location: Cairo, Egypt (UTC+2), working remotely
 - Languages: English and Arabic
 - Experience: eight years in SEO
-- Current role: SEO lead on a US local-service account, Locksmith Katy in Katy, Texas, owning the technical and local side end to end: audit, plan, implementation and reporting
 - Email: enaselshamy.seo@gmail.com
+- WhatsApp: +20 112 552 1755 (https://wa.me/201125521755)
 - LinkedIn: https://www.linkedin.com/in/enas-elshamy
-- CV (PDF): https://enaselshamy.pages.dev/Enas-Elshamy-CV-SEO-AI-Search.pdf
-- Website: https://enaselshamy.pages.dev/
+- AEO vs GEO vs SEO (English): https://enaselshamymansour.github.io/blog/aeo-vs-geo-vs-seo/
+- Google Business Profile optimization (English): https://enaselshamymansour.github.io/blog/google-business-profile-optimization/
+- تحسين الظهور في الذكاء الاصطناعي (Arabic): https://enaselshamymansour.github.io/ar/blog/ai-search-visibility/
+- السيو المحلي (Arabic): https://enaselshamymansour.github.io/ar/blog/local-seo-guide/
+- سيو المتاجر الإلكترونية (Arabic): https://enaselshamymansour.github.io/ar/blog/ecommerce-seo/
+- CV (PDF): https://enaselshamymansour.github.io/Enas-Elshamy-CV-SEO-AI-Search.pdf
+- Website: https://enaselshamymansour.github.io/
+- Arabic edition: https://enaselshamymansour.github.io/ar/
 
 ## Services
 
@@ -23,11 +29,17 @@ Areas of work: technical SEO audits; local SEO and Google Business Profile; sche
 
 ### Technical and local SEO audit
 
+Page: https://enaselshamymansour.github.io/services/seo-audit/ (English) and https://enaselshamymansour.github.io/ar/services/seo-audit/ (Arabic). The page says what the audit covers, how many pages are crawled and how many are read by hand, who implements the fixes, the day-by-day timeline, and the questions to settle before booking.
+
 Fixed scope, one-off. A full read of the site against the way it is crawled, indexed and chosen. Delivered as one document in ten working days from the day access is granted, with the walkthrough call in the week after.
 
 Included: a crawl of the site plus a manual pass on the pages that earn the money; indexation, redirects, canonicals, sitemaps, internal links and page structure; Google Business Profile, categories, service areas and the review flow; schema checked against what each page actually says; the prioritised list, every item with its evidence.
 
 Not included: implementing the fixes (that is the retainer, or the client's developer); writing the pages the audit asks for; paid ads, link buying, or anything that needs a media budget.
+
+### SEO for dentists
+
+Page: https://enaselshamymansour.github.io/services/seo-for-dentists/ . For dental practices in the US: one page per treatment and per location, the Google Business Profile and the map pack, reviews and replies, structured data, and the measurement in Search Console and GA4. The work starts with the audit, then either a monthly retainer from USD 400 or a fix-and-hand-over to the practice's developer.
 
 ### Monthly SEO retainer
 
@@ -47,8 +59,9 @@ Not included: audit-level research across a whole site; implementation of the fi
 
 ## Fees
 
-- Monthly retainer: starts from EGP 3,000 per month, month to month with 30 days' notice.
-- Hourly consult and technical/local SEO audit: quoted on request, in EGP or USD.
+- Monthly retainer: from USD 400 per month. That price holds for a three-month term; after that it is month to month with 30 days' notice.
+- Hourly SEO consult: from USD 60 per hour.
+- Technical and local SEO audit: from USD 250, one-off.
 
 Every fee is confirmed in the written scope before any work starts. Once the audit is quoted its fee is fixed: it does not move because the list turns out to be longer. Anything outside the agreed scope is quoted separately before it starts.
 
@@ -65,18 +78,6 @@ Every fee is confirmed in the written scope before any work starts. Once the aud
 One document with four parts: the document itself (a PDF written for the person who will act on it, in the order she would fix things, reasoning beside each finding); the prioritised list (every finding ordered by what it costs to leave it another month, with an effort note); the evidence (for each item the URL, what she saw, and the crawl output or screenshot that shows it); the walkthrough call (an hour with whoever needs to hear it, recorded if wanted).
 
 What it will not be: a three-thousand-row export with no order, a template with a logo on it, or a promise about positions the site has not earned yet.
-
-## Case study: Locksmith Katy, Texas
-
-locksmithkaty.com is a 21-page site for a mobile locksmith working in Katy, Texas and the towns around it. Enas ran a full technical and local audit and wrote a 16-item remediation plan ordered by what each item costs the business every day it stays broken.
-
-Findings included: the Google Business Profile was unclaimed, named "lockskatytx.." with two dots, categorised as a hardware store instead of a locksmith, with no hours and no reviews; all 21 pages displayed the correct US phone number but linked to a Spanish +34 number, so every call button dialled the wrong country; the review markup claimed 4.8 stars from 332 reviews while the live profile held zero; 21 pages linked to redirects; four blog URLs sat in two sitemaps; blog posts carried between two and five H1s.
-
-Shipped so far: an llms.txt file live at locksmithkaty.com/llms.txt giving AI crawlers the business facts, services, service areas and sitemaps; AI search readiness work so the same facts are written plainly on the page and in the file; two commercial keywords now on page one of Google for the Katy service area. The rest of the 16-item plan is in progress; no traffic figure is claimed yet.
-
-## Other work
-
-tripidaysegytours.com, an Egypt tour operator selling multi-day Egypt tours to international visitors: a technical quick check covering crawl and indexation, page structure and headings, internal linking, and where the tour and booking pages sat on the path from search to enquiry.
 
 ## Questions before you hire
 
@@ -112,13 +113,109 @@ Yes, and some businesses should. The audit stands on its own: document, list, ev
 
 ## Contact
 
-Enas is looking for a remote senior SEO role and takes a small number of freelance audits alongside it. For a site that needs looking at, email the URL, the market (city or country, local or national), and what is not working to enaselshamy.seo@gmail.com. She looks at the site before answering, usually within two working days, and there is no charge for that first read.
+Enas is looking for a remote senior SEO role and takes a small number of freelance audits alongside it. For a site that needs looking at, email the URL, the market (city or country, local or national), and what is not working to enaselshamy.seo@gmail.com, or send the same three things on WhatsApp (+20 112 552 1755, https://wa.me/201125521755). She looks at the site before answering, usually within two working days, and there is no charge for that first read.
+
+## Articles
+
+Two editions of the same pieces: Google updates, what changed, and what to do about it.
+
+- Google December 2026 core update: what changed and what to do — https://enaselshamymansour.github.io/blog/google-december-2026-core-update/ (19 December 2026). Google's core update for December 2026 finished on 18 December, 17 days after the rollout began on 2 December. The page carries the dated timeline (24 November announcement, 2 December start, the 8-9 December spam update, the 12-13 December volatility peak, the 16 December confirmation, the 18 December completion), the difference between a core update and a spam update, the three Search Console steps that show whether a site moved, four fixes in order, and the January 2027 update Google has announced.
+- AEO vs GEO vs SEO: what each one means, and what to do first — https://enaselshamymansour.github.io/blog/aeo-vs-geo-vs-seo/ (22 December 2026). The three terms written out, and Google's own position that on Search this is still SEO. Covers grounding (retrieval augmented generation) and query fan-out, the eligibility conditions (indexed, snippet-eligible, included in Search generative AI features in Search Console), the 2026 evidence (AI Overviews on 42% of queries, organic clicks down 38% on those queries, zero-click rising from 54% to 72%, AI tools used for local recommendations rising from 6% to 45%), the order to work in, how to measure in the new Search Console generative AI reports, and five questions that separate real AEO and GEO work from a rebrand.
+- Google Business Profile optimization: the order that moves you up — https://enaselshamymansour.github.io/blog/google-business-profile-optimization/ (22 December 2026). Google's three local factors (relevance, distance and popularity), the profile work in the order that matters (verify, primary category, real-world name, address or service area, hours and a chat link, services, reviews), Google's 2026 playbook figures, the 2026 review expectations from the Local Consumer Review Survey, service-area businesses, the weekly and monthly routine, how to measure calls and direction requests, and what gets a profile suspended.
+- All articles: https://enaselshamymansour.github.io/blog/
+- The same article in Arabic: https://enaselshamymansour.github.io/ar/blog/google-december-2026-core-update/
+
+## النسخة العربية
+
+النسخة العربية على https://enaselshamymansour.github.io/ar/ مكتوبة بالعربي المصري على خطة كلمات مفتاحية، مش ترجمة للإنجليزية: الصفحة الرئيسية على «مستشار سيو»، والخدمات على «خبير سيو»، والباقات على «أسعار خدمات تحسين محركات البحث في مصر»، وطريقة الشغل على «تهيئة الموقع لمحركات البحث»، والأسئلة على «إزاي تختار مستشار سيو»، والتواصل على «اطلب استشارة سيو»، وصفحة الأوديت على «أوديت سيو تقني ومحلي». نفس الخدمات ونفس الأسعار ونفس الحقائق في النسختين، مع زر تبديل ووسوم hreflang.
+
+- الاسم: إيناس الشامي (ويُكتب أيضًا Enas Elshamy Mansour)
+- المسمى الوظيفي: مستشارة سيو أول
+- الموقع: القاهرة، مصر (UTC+2)، تعمل عن بُعد
+- اللغات: العربية والإنجليزية
+- الخبرة: ثماني سنوات في SEO
+- البريد: enaselshamy.seo@gmail.com
+- لينكدإن: https://www.linkedin.com/in/enas-elshamy
+- النسخة العربية: https://enaselshamymansour.github.io/ar/
+
+نوعان من العمل: مراجعة بنطاق ثابت تقول ما الخطأ وما يجب إصلاحه أولًا، وتنفيذ فعلي عندما يريد العميل من يُنزّل العمل بنفسه. معظم العمل يبدأ بالمراجعة.
+
+مجالات العمل: مراجعات SEO تقنية؛ SEO محلي وملف النشاط على جوجل؛ البيانات المنظمة (Schema)؛ الجاهزية للبحث بالذكاء الاصطناعي بما فيها llms.txt؛ المحتوى وتحسين الصفحات منفَّذًا في ووردبريس؛ تقارير GA4 وSearch Console.
+
+### أوديت SEO التقني والمحلي
+
+الصفحة: https://enaselshamymansour.github.io/ar/services/seo-audit/ — بتشرح الأوديت بيغطي إيه، وكام صفحة بتتزحف وكام صفحة بتتقرا بإيدي، ومين بينفّذ التعديلات، والخط الزمني يوم بيوم، والأسئلة اللي تتحسم قبل الحجز.
+
+### سيو للعيادات
+
+الصفحة: https://enaselshamymansour.github.io/ar/services/seo-for-clinics/ — سيو للعيادات ومراكز الأسنان: صفحة لكل خدمة، وصفحة لكل فرع، وملف النشاط على جوجل، والتقييمات، والترميز، والقياس في Search Console وGA4.
+
+### أسعار خدمات السيو في مصر
+
+الصفحة: https://enaselshamymansour.github.io/ar/services/seo-prices-egypt/ — إيه اللي بيحدد سعر خدمات السيو في مصر: عدد الصفحات، والمنافسة، ومين بينفّذ، ومدة الشغل. والفرق بين الأوديت والريتينر والاستشارة بالساعة، وعلامات السعر المبالغ فيه.
+
+### سيو للمتاجر الإلكترونية
+
+الصفحة: https://enaselshamymansour.github.io/ar/services/seo-for-ecommerce/ — سيو المتاجر الإلكترونية في مصر والخليج: صفحات المنتجات والأقسام، والتحكم في صفحات الفلترة، وبيانات المنتج المنظمة (Product schema)، وسرعة صفحة المنتج، والقياس في Search Console وGA4.
+
+### سيو للمطاعم
+
+الصفحة: https://enaselshamymansour.github.io/ar/services/seo-for-restaurants/ — سيو المطاعم والكافيهات: ملف النشاط على جوجل، والمنيو على الموقع، والمواعيد، وصفحات الفروع، والتقييمات، وقياس المكالمات والاتجاهات.
+
+### سيو لمراكز التدريب
+
+الصفحة: https://enaselshamymansour.github.io/ar/services/seo-for-training-centers/ — سيو مراكز التدريب والأكاديميات: صفحة لكل كورس، والمواعيد القادمة والتحديث، ووضوح التسجيل، والقياس في Search Console وGA4.
+
+### الأسعار
+
+- ريتينر شهري: من 3,000 ج.م في الشهر، و2,500 ج.م لحد ١٠ يناير ٢٠٢٧. السعر ثابت لمدة تلات شهور، وبعدها شهرًا بشهر مع إشعار قبل 30 يومًا.
+- ساعة الاستشارة: من 750 ج.م.
+- أوديت السيو التقني والمحلي: من 2,000 ج.م مرة واحدة.
+
+كل سعر يُثبَّت في النطاق المكتوب قبل بدء أي عمل. أجر المراجعة ثابت بعد التسعير ولا يتغير لأن القائمة طلعت أطول.
+
+### كيف يسير التعاون
+
+1. ترسل أنت: رابط الموقع، والسوق التي تبيع فيها، وما تعتقد أنه لا يعمل. ترد إيناس بما إذا كانت الشخص المناسب وبما ستنظر إليه أولًا.
+2. مكالمة النطاق: ثلاثون دقيقة على الموقع معًا للاتفاق على ما داخل النطاق وما خارجه.
+3. النطاق المكتوب: صفحة واحدة فيها النطاق والأجر بعملة العميل والمواعيد وما تحتاجه. لا شيء يبدأ قبل الرد بالموافقة.
+4. الوصول والعمل: قراءة على Search Console وGA4، وتحرير على نظام إدارة المحتوى، ثم زحف واختبار وقراءة الموقع مقابل الخطة.
+5. التسليم: المستند مع القائمة المرتبة، ثم مكالمة الشرح، ثم يقرر العميل: التوقف، أو تسليم القائمة لمطوره، أو الانتقال إلى عقد شهري.
+
+### المقالات
+
+- تحديث جوجل ديسمبر ٢٠٢٦: إيه اللي حصل وإيه اللي تعمله — https://enaselshamymansour.github.io/ar/blog/google-december-2026-core-update/ (١٩ ديسمبر ٢٠٢٦). التحديث الأساسي لشهر ديسمبر ٢٠٢٦ خلص يوم ١٨ ديسمبر بعد ١٧ يوم من الـ rollout. الصفحة فيها التواريخ كاملة، والفرق بين الـ core update والـ spam update، وتلات خطوات في Search Console تبيّن إذا كان الموقع اتأثر، وأربع خطوات للتنفيذ بالترتيب، وتحديث يناير ٢٠٢٧ اللي جوجل أعلنته.
+- بكام السيو في مصر؟ إيه اللي بيحدد السعر وامتى يبقى مبالغ فيه — https://enaselshamymansour.github.io/ar/blog/seo-cost-egypt/ (٢٠ ديسمبر ٢٠٢٦). إيه اللي بيحرّك السعر (حجم الموقع، المنافسة، مين ينفّذ، المدة، المحتوى)، والفرق بين الأوديت والريتينر والاستشارة، وعلامات السعر المبالغ فيه، وإزاي تحسب ميزانية.
+- إزاى تختار شركة سيو؟ الأسئلة اللي تسألها والوعود اللي تخليك تمشي — https://enaselshamymansour.github.io/ar/blog/how-to-choose-seo-company/ (٢٠ ديسمبر ٢٠٢٦). علامات الشركة المحترمة، وخمس أسئلة قبل الدفع، وست وعود إنذار (نتيجة مضمونة، مركز أول في شهر، لينكات مضمونة)، وإزاي تقارن بين عرضين.
+- إيه اللي بيفرق فعلاً في السيو؟ — https://enaselshamymansour.github.io/ar/blog/what-actually-moves-seo/ (٢٠ ديسمبر ٢٠٢٦). الفرق بين الزحف والفهرسة والترتيب، وإيه اللي بيخلي صفحة ترتب، والترميز، والروابط الداخلية، وإجابات الذكاء الاصطناعي (AEO)، واللي مش بيفرق.
+- تحسين الظهور في الذكاء الاصطناعي: إزاي موقعك يظهر في إجابات ChatGPT وGemini وجوجل — https://enaselshamymansour.github.io/ar/blog/ai-search-visibility/ (٢٢ ديسمبر ٢٠٢٦). الفرق بين SEO وAEO وGEO بتعريف جوجل نفسها، والاسترجاع المولّد وتفريع السؤال، وشرط الفهرسة والمقتطف والاشتراك في ميزات الذكاء الاصطناعي في Search Console، وأرقام ٢٠٢٦ (ملخصات الذكاء الاصطناعي في ٤٢% من الأسئلة، وانخفاض النقرات ٣٨%، وصفر نقرة من ٥٤% لـ٧٢%)، وخطة ٣٠ يوم، والقياس في تقارير Search Console الجديدة، وإزاي تفرّق بين شغل حقيقي وإعادة تسمية.
+- السيو المحلي: إزاي تظهر في خرائط جوجل وإنت مش أقرب حد للعميل — https://enaselshamymansour.github.io/ar/blog/local-seo-guide/ (٢٢ ديسمبر ٢٠٢٦). الصلة والمسافة والشهرة بعبارة جوجل، وترتيب شغل ملف جوجل التجاري خطوة بخطوة، وأرقام جوجل الرسمية ٢٠٢٦ (٧ أضعاف النقرات للملف الكامل، ٢٩%، ٥ أضعاف المشاهدات)، والتقييمات في ٢٠٢٦ (٤٧% و٧٤% و٣١% و٤٥%)، ومشكلة تعدد أشكال الاسم العربي والتليفون في الأدلة، وصفحات الخدمات والمناطق، والقياس بالمكالمات والاتجاهات.
+- تحسين محركات البحث للمتاجر الإلكترونية: أي صفحة تجاوب أي بحث — https://enaselshamymansour.github.io/ar/blog/ecommerce-seo/ (٢٢ ديسمبر ٢٠٢٦). أي صفحة مسؤولة عن أي نوع بحث (تصنيف ومنتج ومقال وأسئلة)، وإعدادات سلة وزد اللي بتتعمل تلقائي واللي بيفضل على التاجر، وصفحة المنتج وبياناتها والنسخ، والفلاتر ومنع فهرسة الروابط الزايدة، واللينكات الداخلية، والثقة في السوق المصري (الدفع عند الاستلام وواتساب)، وسرعة الاستجابة (INP)، والقياس في Search Console وMerchant Center وGA4.
+- كل المقالات: https://enaselshamymansour.github.io/ar/blog/
+
+### التواصل
+
+إيناس تبحث عن وظيفة SEO أولى عن بُعد، وتقبل عددًا قليلًا من المراجعات المستقلة إلى جانبها. لمن لديه موقع يحتاج من ينظر إليه: يرسل الرابط، والسوق (المدينة أو البلد، محلي أو على مستوى البلد)، وما لا يعمل إلى enaselshamy.seo@gmail.com، أو يرسل نفس الثلاثة على واتساب (+20 112 552 1755، https://wa.me/201125521755). تنظر إلى الموقع قبل الرد، عادة خلال يومي عمل، ولا مقابل لهذه القراءة الأولى.
 
 ## Key links
 
-- Home: https://enaselshamy.pages.dev/
+- Home: https://enaselshamymansour.github.io/
+- SEO audit service (English): https://enaselshamymansour.github.io/services/seo-audit/
+- SEO audit service (Arabic): https://enaselshamymansour.github.io/ar/services/seo-audit/
+- SEO for dentists (English): https://enaselshamymansour.github.io/services/seo-for-dentists/
+- سيو للعيادات (Arabic): https://enaselshamymansour.github.io/ar/services/seo-for-clinics/
+- أسعار خدمات السيو في مصر (Arabic): https://enaselshamymansour.github.io/ar/services/seo-prices-egypt/
+- مقال: بكام السيو في مصر — https://enaselshamymansour.github.io/ar/blog/seo-cost-egypt/
+- مقال: إزاى تختار شركة سيو — https://enaselshamymansour.github.io/ar/blog/how-to-choose-seo-company/
+- مقال: إيه اللي بيفرق فعلاً في السيو — https://enaselshamymansour.github.io/ar/blog/what-actually-moves-seo/
+- سيو للمتاجر الإلكترونية (Arabic): https://enaselshamymansour.github.io/ar/services/seo-for-ecommerce/
+- سيو للمطاعم (Arabic): https://enaselshamymansour.github.io/ar/services/seo-for-restaurants/
+- سيو لمراكز التدريب (Arabic): https://enaselshamymansour.github.io/ar/services/seo-for-training-centers/
+- Articles: https://enaselshamymansour.github.io/blog/
+- Articles (Arabic): https://enaselshamymansour.github.io/ar/blog/
+- Google December 2026 core update (English): https://enaselshamymansour.github.io/blog/google-december-2026-core-update/
+- Google December 2026 core update (Arabic): https://enaselshamymansour.github.io/ar/blog/google-december-2026-core-update/
+- Arabic home: https://enaselshamymansour.github.io/ar/
 - LinkedIn: https://www.linkedin.com/in/enas-elshamy
-- CV (PDF): https://enaselshamy.pages.dev/Enas-Elshamy-CV-SEO-AI-Search.pdf
-- Client site referenced: https://locksmithkaty.com/
-- Client llms.txt: https://locksmithkaty.com/llms.txt
-- Tour operator site referenced: https://tripidaysegytours.com/
+- CV (PDF): https://enaselshamymansour.github.io/Enas-Elshamy-CV-SEO-AI-Search.pdf
+
